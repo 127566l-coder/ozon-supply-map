@@ -1,0 +1,215 @@
+{
+  "format": "tamkar-calculator-v5",
+  "priceUpdated": "15.12.2026 19:51 МСК",
+  "orderFrom": "2026-12-08",
+  "orderTo": "2026-12-14",
+  "orderDays": 7,
+  "financeFrom": "2026-12-01",
+  "financeTo": "2026-12-14",
+  "rows": [
+    {
+      "a": 110,
+      "price": 875,
+      "cost": 89,
+      "logs": [
+        39,
+        113
+      ],
+      "logSource": [
+        "Dropzon, предыдущий снимок при цене до 300",
+        "Dropzon, текущая цена"
+      ],
+      "q": 88.5,
+      "orders": 149,
+      "sold": 191,
+      "storage": 842
+    },
+    {
+      "a": 115,
+      "price": 300,
+      "cost": 69,
+      "logs": [
+        36,
+        95
+      ],
+      "logSource": [
+        "Dropzon, текущая цена",
+        "Условная оценка модели"
+      ],
+      "q": 85,
+      "orders": 18,
+      "sold": 28,
+      "storage": 187
+    },
+    {
+      "a": 116,
+      "price": 300,
+      "cost": 69,
+      "logs": [
+        32,
+        95
+      ],
+      "logSource": [
+        "Dropzon, текущая цена",
+        "Условная оценка модели"
+      ],
+      "q": 93.3,
+      "orders": 42,
+      "sold": 62,
+      "storage": 391
+    },
+    {
+      "a": 117,
+      "price": 300,
+      "cost": 69,
+      "logs": [
+        39,
+        95
+      ],
+      "logSource": [
+        "Dropzon, текущая цена",
+        "Условная оценка модели"
+      ],
+      "q": 85.3,
+      "orders": 13,
+      "sold": 14,
+      "storage": 92
+    },
+    {
+      "a": 118,
+      "price": 985,
+      "cost": 103,
+      "logs": [
+        40,
+        110
+      ],
+      "logSource": [
+        "Оценка аналога",
+        "Dropzon, текущая цена"
+      ],
+      "q": 89.9,
+      "orders": 8,
+      "sold": 11,
+      "storage": 13
+    },
+    {
+      "a": 119,
+      "price": 875,
+      "cost": 89,
+      "logs": [
+        36,
+        111
+      ],
+      "logSource": [
+        "Dropzon, предыдущий снимок при цене до 300",
+        "Dropzon, текущая цена"
+      ],
+      "q": 90,
+      "orders": 31,
+      "sold": 24,
+      "storage": 77
+    },
+    {
+      "a": 120,
+      "price": 875,
+      "cost": 89,
+      "logs": [
+        39,
+        115
+      ],
+      "logSource": [
+        "Dropzon, предыдущий снимок при цене до 300",
+        "Dropzon, текущая цена"
+      ],
+      "q": 89.2,
+      "orders": 21,
+      "sold": 27,
+      "storage": 85
+    },
+    {
+      "a": 125,
+      "price": 300,
+      "cost": 82,
+      "logs": [
+        40,
+        95
+      ],
+      "logSource": [
+        "Dropzon, текущая цена",
+        "Условная оценка модели"
+      ],
+      "q": 89.4,
+      "orders": 17,
+      "sold": 14,
+      "storage": 176
+    },
+    {
+      "a": 126,
+      "price": 900,
+      "cost": 91,
+      "logs": [
+        40,
+        110
+      ],
+      "logSource": [
+        "Оценка аналога",
+        "Dropzon, текущая цена"
+      ],
+      "q": 91.6,
+      "orders": 18,
+      "sold": 20,
+      "storage": 64
+    },
+    {
+      "a": 130,
+      "price": 175,
+      "cost": 40,
+      "logs": [
+        37,
+        null
+      ],
+      "logSource": [
+        "Dropzon, текущая цена",
+        "Нет данных"
+      ],
+      "q": 81.9,
+      "orders": 51,
+      "sold": 61,
+      "storage": 215
+    },
+    {
+      "a": 140,
+      "price": 175,
+      "cost": 40,
+      "logs": [
+        29,
+        null
+      ],
+      "logSource": [
+        "Dropzon, текущая цена",
+        "Нет данных"
+      ],
+      "q": 91.6,
+      "orders": 28,
+      "sold": 95,
+      "storage": 425
+    },
+    {
+      "a": 145,
+      "price": 175,
+      "cost": 36,
+      "logs": [
+        30,
+        null
+      ],
+      "logSource": [
+        "Dropzon, текущая цена",
+        "Нет данных"
+      ],
+      "q": 89.9,
+      "orders": 8,
+      "sold": 35,
+      "storage": 711
+    }
+  ]
+}
