@@ -1,5 +1,5 @@
 {
-  "format": "tamkar-calculator-v5",
+  "format": "tamkar-calculator-v51",
   "priceUpdated": "15.12.2026 19:51 МСК",
   "orderFrom": "2026-12-08",
   "orderTo": "2026-12-14",
@@ -22,7 +22,24 @@
       "q": 88.5,
       "orders": 149,
       "sold": 191,
-      "storage": 842
+      "storage": 842,
+      "observed": [
+        {
+          "date": "2026-12-10",
+          "p": 300,
+          "b": 212,
+          "coinvest": 29.3,
+          "orders": 31
+        },
+        {
+          "date": "2026-12-14",
+          "p": 759,
+          "b": 349,
+          "coinvest": 54,
+          "orders": 19
+        }
+      ],
+      "marketingPrice": null
     },
     {
       "a": 115,
@@ -39,7 +56,18 @@
       "q": 85,
       "orders": 18,
       "sold": 28,
-      "storage": 187
+      "storage": 187,
+      "observed": [
+        {
+          "date": "2026-12-14",
+          "p": 281,
+          "b": 202,
+          "coinvest": 28.1,
+          "orders": 1
+        },
+        null
+      ],
+      "marketingPrice": null
     },
     {
       "a": 116,
@@ -56,7 +84,18 @@
       "q": 93.3,
       "orders": 42,
       "sold": 62,
-      "storage": 391
+      "storage": 391,
+      "observed": [
+        {
+          "date": "2026-12-15",
+          "p": 300,
+          "b": 216,
+          "coinvest": 28,
+          "orders": 4
+        },
+        null
+      ],
+      "marketingPrice": null
     },
     {
       "a": 117,
@@ -73,7 +112,18 @@
       "q": 85.3,
       "orders": 13,
       "sold": 14,
-      "storage": 92
+      "storage": 92,
+      "observed": [
+        {
+          "date": "2026-12-14",
+          "p": 290,
+          "b": 256,
+          "coinvest": 11.7,
+          "orders": 2
+        },
+        null
+      ],
+      "marketingPrice": null
     },
     {
       "a": 118,
@@ -90,7 +140,18 @@
       "q": 89.9,
       "orders": 8,
       "sold": 11,
-      "storage": 13
+      "storage": 13,
+      "observed": [
+        null,
+        {
+          "date": "2026-12-13",
+          "p": 800,
+          "b": 499,
+          "coinvest": 37.6,
+          "orders": 1
+        }
+      ],
+      "marketingPrice": null
     },
     {
       "a": 119,
@@ -107,7 +168,24 @@
       "q": 90,
       "orders": 31,
       "sold": 24,
-      "storage": 77
+      "storage": 77,
+      "observed": [
+        {
+          "date": "2026-12-10",
+          "p": 300,
+          "b": 207,
+          "coinvest": 31,
+          "orders": 7
+        },
+        {
+          "date": "2026-12-14",
+          "p": 770,
+          "b": 386,
+          "coinvest": 49.9,
+          "orders": 1
+        }
+      ],
+      "marketingPrice": null
     },
     {
       "a": 120,
@@ -124,7 +202,24 @@
       "q": 89.2,
       "orders": 21,
       "sold": 27,
-      "storage": 85
+      "storage": 85,
+      "observed": [
+        {
+          "date": "2026-12-10",
+          "p": 300,
+          "b": 207,
+          "coinvest": 31,
+          "orders": 1
+        },
+        {
+          "date": "2026-12-13",
+          "p": 770,
+          "b": 422,
+          "coinvest": 45.2,
+          "orders": 4
+        }
+      ],
+      "marketingPrice": null
     },
     {
       "a": 125,
@@ -141,7 +236,18 @@
       "q": 89.4,
       "orders": 17,
       "sold": 14,
-      "storage": 176
+      "storage": 176,
+      "observed": [
+        {
+          "date": "2026-12-15",
+          "p": 300,
+          "b": 265,
+          "coinvest": 11.7,
+          "orders": 6
+        },
+        null
+      ],
+      "marketingPrice": null
     },
     {
       "a": 126,
@@ -158,7 +264,18 @@
       "q": 91.6,
       "orders": 18,
       "sold": 20,
-      "storage": 64
+      "storage": 64,
+      "observed": [
+        null,
+        {
+          "date": "2026-12-15",
+          "p": 900,
+          "b": 509,
+          "coinvest": 43.4,
+          "orders": 2
+        }
+      ],
+      "marketingPrice": null
     },
     {
       "a": 130,
@@ -175,7 +292,18 @@
       "q": 81.9,
       "orders": 51,
       "sold": 61,
-      "storage": 215
+      "storage": 215,
+      "observed": [
+        {
+          "date": "2026-12-14",
+          "p": 199,
+          "b": 151,
+          "coinvest": 24.1,
+          "orders": 2
+        },
+        null
+      ],
+      "marketingPrice": null
     },
     {
       "a": 140,
@@ -192,7 +320,18 @@
       "q": 91.6,
       "orders": 28,
       "sold": 95,
-      "storage": 425
+      "storage": 425,
+      "observed": [
+        {
+          "date": "2026-12-13",
+          "p": 199,
+          "b": 144,
+          "coinvest": 27.6,
+          "orders": 5
+        },
+        null
+      ],
+      "marketingPrice": null
     },
     {
       "a": 145,
@@ -209,7 +348,19 @@
       "q": 89.9,
       "orders": 8,
       "sold": 35,
-      "storage": 711
+      "storage": 711,
+      "observed": [
+        {
+          "date": "2026-12-15",
+          "p": 169,
+          "b": 131,
+          "coinvest": 19.6,
+          "orders": 9
+        },
+        null
+      ],
+      "marketingPrice": null
     }
-  ]
+  ],
+  "buyerUpdated": "15.12.2026 · РНП по дням, 7–15.12; текущая витрина не передана"
 }
