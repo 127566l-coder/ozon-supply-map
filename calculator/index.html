@@ -1,0 +1,290 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ТАМКАР · Юнит-экономика 2.0</title><style>
+*{box-sizing:border-box}body{margin:0;color:#142841;background:#f3f6fa;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,select,input{border-radius:7px;border:1px solid #d5deea;background:white;padding:7px 12px;font-size:14px}button{font-weight:550;white-space:nowrap}button:hover,select:hover{background:#e8f1fb;color:#113e76}button:active{transform:translateY(1px)}:focus-visible{outline:3px solid #45a8ed;outline-offset:1px}button.on,.primary{color:white;background:#1858b5;border-color:#1858b5}header{background:#102945;color:#fff}.wrap{max-width:1550px;margin:auto;padding:0 3%}.line,.flex,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.line{justify-content:space-between}header .line{min-height:64px;padding:10px 0}.brand{font-weight:760;font-size:19px;letter-spacing:1.6px}.brand i{font-style:normal;font-size:14px;font-weight:450;letter-spacing:0;border-left:1px solid #66809b;padding-left:16px;margin-left:6px;color:#d4e4f8}header button{border-color:#42617e;background:#193856;font-weight:500;display:flex;align-items:center;gap:8px}header button:hover{background:#264768;color:white}header .import{background:#b3f2dd;color:#103d39;border-color:#b3f2dd}h1{font-size:clamp(24px,2.1vw,34px);line-height:1.2;letter-spacing:-.7px;margin:0 0 5px}h2{font-size:20px;margin:0}p{margin:6px 0 14px}small,.hint,.muted{color:#516882;font-size:14px}small{font-size:13px;display:block}.heading{margin:24px 0 17px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 20px;background:white;border-radius:13px;border:1px solid #dce5ef;overflow:hidden}.kpis section{padding:15px 20px;border-left:1px solid #dce5ef}.kpis section:first-child{border:0;background:#e1f6ef;color:#055744}.kpis b{display:block;font-size:clamp(22px,1.9vw,30px);letter-spacing:-.6px;line-height:1.4}.kpis span{font-size:14px;font-weight:550}.kpis small{margin-top:3px}.panel{background:white;border:1px solid #dce4ef;border-radius:13px;box-shadow:0 3px 8px #1e395006;overflow:hidden}.tab{border:none;background:none;border-radius:0;padding:13px 1px 12px;font-size:15px;color:#526881;border-bottom:3px solid transparent}.tab.active{border-bottom-color:#195abc;color:#195abc}.toolbar{padding:0 17px;gap:8px;border-bottom:1px solid #e1e9f1}.toolbar nav{gap:24px}.toolbar .flex{margin:8px 0}.bar{padding:12px 16px;gap:9px;font-size:14px}.bar .flex{gap:5px}.bar button{padding:6px 10px}.bar strong{margin-right:5px}.chip{background:#eef2f8;padding:4px;display:inline-flex;border-radius:9px;gap:1px}.chip button{border:none;background:none;color:#4b617a}.chip button.on{background:#fff;box-shadow:0 1px 4px #172a5126;color:#184d94}.scroll{overflow:auto}table{width:100%;border-spacing:0;white-space:nowrap;text-align:right;font-size:15px}th,td{border-bottom:1px solid #e1e8f0;padding:6px 11px}th{font-size:14px;font-weight:550;color:#445d79;background:#f6f8fb}thead tr:first-child th{border-top:1px solid #dfe7ef}thead tr:first-child th.band{text-align:center;font-size:15px;letter-spacing:.1px;padding:8px}.a{background:#f2fbf8}.b{background:#f3f7ff}th.band.a{background:#d8f3ea;color:#075b49}th.band.b{background:#dfebff;color:#1b4e9e}.start{border-left:1px solid #dce5ed}th:first-child,td:first-child{position:sticky;left:0;z-index:1;text-align:left;padding-left:18px}td:first-child{background:white}tbody tr:hover td{background:#fff8e9}td:first-child button{color:#1657ad;font-weight:700;font-size:16px;background:none;border:0;padding:3px 0;border-radius:0;border-bottom:1px dashed #7da2cc}td:first-child button:hover{color:#133052}td.pos,.pos{color:#05765b;font-weight:650}td.neg,.neg{color:#b52535;font-weight:650}input{width:78px;text-align:right;padding:5px 7px;background:#fff;border-color:#cddae8;font-variant-numeric:tabular-nums}input[type=number]{appearance:textfield;-moz-appearance:textfield}input::-webkit-inner-spin-button{appearance:none}input:invalid{border-color:#d83232;background:#fff1f1}td input{width:68px;font-size:15px}td input.narrow{width:58px}.pick{display:inline-flex;gap:2px;border-radius:7px;padding:2px;background:#edf2f8}.pick button{border:none;border-radius:5px;background:none;padding:4px 8px;color:#52677f}.pick .yes0{background:#0b7963;color:white}.pick .yes1{background:#245bb1;color:white}.foot{padding:11px 16px;font-size:14px;color:#516882}.warn{color:#804712;background:#fff5da;border-radius:9px;margin:10px 0;padding:10px 14px;font-size:14px}details{margin:15px 0 28px;background:white;border:1px solid #dce5ef;border-radius:12px;padding:14px 18px;font-size:15px}summary{cursor:pointer;font-weight:600}details p:first-of-type{margin-top:14px}a{color:#1454ad}dialog{border:none;box-shadow:0 12px 90px #0f244735;border-radius:15px;color:inherit;padding:0;width:min(760px,96%);max-height:92dvh}dialog::backdrop{background:#061a3659}.modalHead{position:sticky;top:0;padding:16px 21px;background:white;border-bottom:1px solid #e2e8ef;z-index:3}.modalHead button{font-size:21px;padding:1px 9px}.body{padding:18px 22px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.grid label{font-size:14px;color:#3d566e}.grid input,.grid select{display:block;width:100%;text-align:left;font-size:16px;margin:5px 0;padding:8px;color:#142841}.body table{font-size:14px}.body .scroll{margin:13px 0}.body td{padding:6px 9px}.body tr:last-child td{font-weight:700}.body .primary{margin-top:12px}.body p{font-size:15px}select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='9' viewBox='0 0 12 9'%3E%3Cpath d='M1 2l5 5 5-5' fill='none' stroke='%23344a60' stroke-width='1.5'/%3E%3C/svg%3E");background-position:calc(100% - 10px) center;background-repeat:no-repeat;padding-right:28px!important}.toast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);border-radius:10px;background:#102945;color:white;padding:12px 17px;z-index:4;font-size:14px}#updated{font-size:13px;color:#536982}#file{width:100%;text-align:left;padding:12px;margin:8px 0}textarea{width:100%;min-height:94px;resize:vertical;font:14px monospace;border:1px solid #c9d5e0;border-radius:7px}footer{margin:16px auto 28px}#scens{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}#scens button{text-align:left;padding:12px 15px;white-space:normal;border-radius:10px}#scens b{display:block;font-size:20px}#scens small{font-weight:400}.subtle{background:#f8fbff;padding:12px;border-radius:10px;font-size:14px;margin-top:8px}.mobile{display:none}
+@media(min-width:1500px){td{padding:8px 15px}}@media(max-width:1130px){td,th{padding:6px 7px;font-size:14px}th:first-child,td:first-child{padding-left:10px}.wrap{padding:0 1.6%}.kpis section{padding:12px}.toolbar nav{gap:14px}.bar{padding:10px}.pick button{padding:4px 5px}}
+@media(max-width:850px){.kpis{grid-template-columns:1fr 1fr}.kpis section{border-bottom:1px solid #dce5ef}.grid{grid-template-columns:1fr 1fr}.wrap{padding:0 12px}.heading{margin:16px 0}.bar,.toolbar{padding:8px}.mobile{display:block}.toolbar .flex{margin:0}.toolbar nav{flex-wrap:nowrap;overflow:auto;width:100%;gap:16px}.tab{font-size:14px;padding:4px 0}.kpis{margin-bottom:12px}.kpis small{font-size:12px}.kpis b{font-size:21px}.kpis span{font-size:13px}.brand{font-size:17px}header button{padding:6px 9px}#scens{grid-template-columns:1fr}#scens b{display:inline;font-size:16px;margin-left:8px}.body{padding:14px}.scroll{max-height:73vh}.scroll thead{position:sticky;top:0;z-index:2}th:first-child,td:first-child{box-shadow:2px 0 4px #1429410e}td input{width:58px}#updated{font-size:13px}}
+header .wrap{padding-inline:3%}
+@media(min-width:1000px){header .line{min-height:54px;padding-block:7px}.heading{margin:16px 0 12px}.kpis{margin-bottom:13px}.kpis section{padding-block:11px}.bar{padding-block:9px}.toolbar .flex{margin:5px 0}.tab{padding-block:11px}td{padding-block:4px}td input{padding:4px}td input.narrow{width:63px}.pick button{padding-block:3px}}
+@media(max-height:820px) and (min-width:1000px){td{padding-block:3px}.kpis section{padding-block:7px}.bar{padding-block:6px}.heading{margin:10px 0}.kpis b{font-size:23px}}
+
+
+[hidden]{display:none!important}.kpis section:first-child{color:#142841}.group th{padding:9px 10px}.unitLink{font-weight:700;color:#1657ad;text-decoration:underline;text-underline-offset:3px}.sheet{min-width:1020px}.sheet td{height:48px}.sheet input{width:63px;font-size:15px}.sheet input.quote{width:74px}.sheet td .mark{display:inline-block;width:10px;font-size:12px;color:#516882;text-align:right}.sheet td.out{font-size:16px;min-width:100px}.sheet td.out small{font-size:12px;line-height:1.2}.sheet td.out span{white-space:nowrap}.bar input{width:67px}.drr-buttons{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}.subtitle{color:#516882;font-size:14px}.nowrap{white-space:nowrap}.nowrap small{font-weight:400}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.detail-grid label{display:block;color:#304b66}.detail-grid input{margin-top:5px;width:109px}.detail-net{font-weight:700}.inline{display:inline-block}.in-panel{padding:10px 16px}.sheet tr:hover td.a{background:#e5f7ef}.sheet tr:hover td.b{background:#eaf2ff}.kpis b.neg{color:#b52535}.subtle a{display:inline-block;margin-top:3px}.currentSource{font-size:13px;color:#516882}.currentSource span{white-space:nowrap}td.result-invalid{font-size:14px;color:#516882}.watch{margin:12px 0}.week-note{color:#425a72;font-size:14px;margin:12px 0;max-width:100ch}.disc{text-align:right}.alignleft{text-align:left}.scroll #factTable td,.scroll #factTable th{padding-block:9px}.note-footer{margin:16px 0 25px}.smalltext{font-size:13px}
+@media(min-width:1000px){header .line{min-height:54px}.heading{margin:16px 0 12px}.kpis{margin-bottom:13px}.kpis section{padding-block:11px}}
+@media(max-width:850px){.sheet td{height:44px}.scroll{max-height:none}.scroll thead{position:static}.sheet th:first-child,.sheet td:first-child{z-index:1}.detail-grid{gap:7px}.kpis b{letter-spacing:0}}
+
+.sheet2{min-width:1180px}.sheet2 td{padding:7px}.sheet2 input{width:75px}.sheet2 input.quote{width:86px}.sheet2 th{white-space:normal;min-width:73px}.sheet2 td small{font-size:11px;max-width:100px;white-space:normal}.sheet2 td:first-child small{max-width:140px}.sheet2 td.out{font-weight:700;font-size:17px}.glabel{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:#425a72}.glabel input{width:63px}.grid .glabel{display:block}.grid .glabel input{width:100%}.scenario-card{background:white;border:1px solid #dce5ef;border-radius:10px;padding:12px 15px}.scenario-card b{display:block;font-size:21px}.note-footer{margin:16px 0}.scope-select{min-width:150px}.foot{white-space:normal}.toolbar .tab{padding:13px 4px}.body input[type=date]{width:160px}.body #importfile{width:100%}.body #importtext{min-height:180px}.detail-grid label{font-size:13px}.detail-grid input{display:block}.plan-controls{border-bottom:1px solid #e1e9f1;padding:10px 16px}.sheet2 .neg{color:#b52535}.sheet2 .pos{color:#05765b}@media(max-width:850px){.sheet2{min-width:1100px}.glabel input{width:60px}.scroll{max-height:none}.brand i{display:none}.wrap{padding:0 10px}}</style></head><body><section id="private-loader" class="wrap"><div class="heading"><h1>ТАМКАР · Калькулятор 2.0</h1><p class="hint">Ваши финансовые данные остаются в вашем браузере.</p></div><div class="panel body"><h2>Первый запуск</h2><p>Скачайте файл данных из закрытого GitHub и выберите его ниже. После загрузки калькулятор откроется автоматически. В этом браузере данные сохраняются локально.</p><p><a href="https://github.com/127566l-coder/ozon-control-center/blob/main/docs/ozon-model/unit-calculator-data.json" target="_blank" rel="noopener">Открыть файл данных в закрытом GitHub</a> (нажмите Download raw file).</p><label for="private-file">Выберите JSON-файл данных</label><input id="private-file" type="file" accept=".json,application/json" style="width:100%;text-align:left"><details><summary>Или вставьте JSON</summary><textarea id="private-text" aria-label="Данные калькулятора JSON"></textarea><button id="private-paste" class="primary">Загрузить данные</button></details><p id="private-error" role="alert"></p><p class="hint">Не загружайте API-ключи. Файл обрабатывается локально, без отправки на сервер.</p></div></section><div id="private-app" hidden><header><div class="wrap line"><div class="brand">ТАМКАР <i>Ozon · FBO · 2.0</i></div><div class="flex"><button id="reset">Сбросить</button><button id="export">Скачать CSV</button><button class="import" id="import">Данные Dropzon</button></div></div></header><main class="wrap"><div class="line heading"><div><h1>Юнит-экономика металла</h1><div class="hint" id="updated"></div></div><div class="flex"><select id="scope" class="scope-select" aria-label="Ассортимент"><option value="metal">Металл · 9 SKU</option><option value="all">Весь ассортимент · 12 SKU</option></select><button id="settings">Тарифы и расходы</button><button class="primary" id="today">План на сегодня</button></div></div><div aria-live="polite" class="kpis" id="kpis"></div><section class="panel"><div class="line toolbar"><nav id="nav" aria-label="Разделы"></nav><div class="flex"><span class="hint">Скидка Ozon</span><div class="chip" id="hist"></div></div></div><div class="line bar" id="comparebar"><div class="flex" id="rates"></div><div class="flex"><span class="hint">В план</span><button data-preset="low">Все по 300 ₽</button><button data-preset="high">Все выше 300 ₽</button><button data-preset="now">Цены Dropzon</button></div></div><div class="line plan-controls" id="planbar" hidden><label>Реклама <select id="admode"><option value="week">Расход в неделю (₽)</option><option value="rate">ДРР на выкуп (%)</option></select></label><span class="hint">В режиме недельного расхода суммы фиксированы и не исчезают при нуле заказов. Начальный план — полное освоение текущих лимитов, не факт.</span></div><div class="scroll" id="deck"><table class="sheet2" id="board"></table></div><div class="foot" id="foot"></div></section><div id="scens"></div><div class="warn" id="risk" hidden></div><div class="hint" id="legend"></div><details><summary>Как читать расчёт и откуда взялись цифры</summary><p><b>Сравнение цен.</b> Две независимые полки 101–300 ₽ и выше 300 ₽. Цена продавца P, цена покупателя B. Нажмите артикул для подробностей. «Сценарий» задаёт две скидки независимо; «По заказам» использует индивидуальные B/P из рублёвых заказов 7–14 декабря, исключая отмены, отдавая приоритет 11–14 декабря. Цена и комиссия вычисляются по каждой единице, затем усредняются. Выборка не описывает всех посетителей. Ввод покупательской цены вручную отменяет авторасчёт только в своей ячейке. При переключении режима скидки ручные цены сбрасываются. Ни один режим не предсказывает соинвест.</p><p><b>Формула из действующего GitHub-калькулятора.</b> Номинальная комиссия N=P×тариф. Комиссия F=max(N×минимальная доля,N−(P−B)). Остаток скидки R=max(0,(P−B)−(N−F)). Вклад до рекламы=B−F−себестоимость−логистика−отдельный эквайринг−налог−прочие расходы. Прибыль на выкуп при ДРР = вклад−P×ДРР+условный зачёт. До 101 ₽ тариф не моделируется. УСН 6% от B — приближение, изменяемое в настройках. Не выдаём расчёт Ozon за окончательные начисления.</p><p><b>Услуги.</b> Логистика Dropzon на один выкуп уже включает невыкупы, а при расчёте по транзакциям может включать эквайринг и кросс-докинг. Дополнительный эквайринг по умолчанию 0%, чтобы не списывать его дважды; уточнить состав логистики. Резерв хранения/обработки и отдельные расходы — изменяемые. Смена выкупа требует перепроверки логистики. В другой тарифной полке используются помеченные оценки. Не считаем пустые поля нулём. Пластик выше 300 ₽ без подтверждённых данных требует ручного ввода.</p><p><b>Зачёт услуг.</b> 0% по умолчанию. До 100% остатка скидки — только чувствительность. В сравнении ограничен логистикой и рекламой строки; в плане — общей моделируемой суммой логистики и рекламы, распределение между строками пропорционально остатку скидки и является условным. Нет гарантии, что Ozon зачтёт эти услуги. Не добавляем этот зачёт к фактической прибыли.</p><p><b>План.</b> Заказы в сутки × дней × выкуп = ожидаемые выкупы; исходный выкуп среди отправлений не учитывает отдельную вероятность отмены до отгрузки. Реклама = недельный расход × дней / 7 ИЛИ процент от оборота выкупленных товаров по P. Не оба сразу. Прибыль = сумма вкладов − реклама + условный зачёт − общие расходы. ROI = итоговая прибыль / закупочная стоимость ожидаемых выкупов. Объём и выкуп задаются вручную; остатки и спрос не гарантированы. Цель рассчитывается при сохранении структуры и выбранного режима расходов. Не изменяем кабинет.</p><p><b>Факт.</b> Отдельная вкладка за 1–14 декабря. Экономика по операциям отличается от РНП по заказам и прогноза. Сумма по выбранным артикулам не равна итогу магазина после общих расходов. Две суммы по кабинету — финансовые представления Dropzon, не усредняются.</p><p>Источники: Dropzon get_unit_economics, get_rnp, get_fin_products, get_finance, get_ad_campaigns; обезличенные соотношения из CSV Ozon, выгрузка 14.12; <a href="https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/" target="_blank" rel="noopener">правила Ozon с 1 декабря</a>. Исходная формула: docs/ozon-model/unit-calculator.html и MODEL.md. Все расчёты выполняются локально без отправки данных на сторонние серверы.</p></details><footer class="hint" id="save"></footer></main><dialog id="dlg"><div class="line modalHead"><h2 id="dialogTitle"></h2><button id="close" aria-label="Закрыть">×</button></div><div class="body" id="dialogBody"></div></dialog></div><script>function unitModel(input,settings){
+ const {price,buyers,cost,log,extra=0}=input;
+ const valid=n=>typeof n==="number"&&Number.isFinite(n)&&n>=0;
+ if(![price,cost,log,extra,settings.lowFee,settings.highFee,settings.minFee,settings.tax,settings.acq].every(valid)||price<101||cost<=0||!Array.isArray(buyers)||!buyers.length||buyers.some(b=>!valid(b)||b<=0||b>price)||[settings.lowFee,settings.highFee,settings.minFee,settings.tax,settings.acq].some(v=>v>100))return null;
+ const rate=(price<=300?settings.lowFee:settings.highFee)/100,nominal=price*rate;
+ const result={price,nominal,rate:rate*100,buyer:0,fee:0,excess:0,tax:0,acquiring:0,cost,log,extra,preAd:0};
+ for(const buyer of buyers){
+  const discount=price-buyer,fee=Math.max(nominal*settings.minFee/100,nominal-discount);
+  const excess=Math.max(0,discount-(nominal-fee));
+  const tax=(settings.taxBase==="seller"?price:buyer)*settings.tax/100;
+  const acquiring=(settings.acqBase==="seller"?price:buyer)*settings.acq/100;
+  result.buyer+=buyer;result.fee+=fee;result.excess+=excess;result.tax+=tax;result.acquiring+=acquiring;
+  result.preAd+=buyer-fee-cost-log-extra-tax-acquiring;
+ }
+ for(const k of ["buyer","fee","excess","tax","acquiring","preAd"])result[k]/=buyers.length;
+ return result;
+}
+function planModel(rows,settings,scale=1){
+ const ok=n=>typeof n==="number"&&Number.isFinite(n)&&n>=0;
+ if(![settings.fixed,settings.days,settings.credit,scale].every(ok)||settings.days<=0||settings.credit>100||!["week","rate"].includes(settings.adMode))return null;
+ const result={rows:[],orders:0,buyouts:0,orderedRub:0,sellerRub:0,buyerRub:0,cost:0,ads:0,log:0,excess:0,preCredit:0,credit:0,net:0,roi:null,drr:null,tacos:null};
+ for(const r of rows){
+  if(![r.daily,r.q].every(ok)||r.q>100||!r.unit||(settings.adMode==="week"?!ok(r.week):!ok(r.drr)||r.drr>100))return null;
+  const orders=r.daily*scale*settings.days,buyouts=orders*r.q/100,u=r.unit;
+  const ads=settings.adMode==="week"?r.week*settings.days/7:u.price*buyouts*r.drr/100;
+  const preCredit=buyouts*u.preAd-ads,excess=buyouts*u.excess,log=buyouts*u.log;
+  const z={a:r.a,orders,buyouts,ads,preCredit,excess,log,credit:0,net:preCredit,perBuyout:null};
+  result.rows.push(z);result.orders+=orders;result.buyouts+=buyouts;result.orderedRub+=orders*u.price;result.sellerRub+=buyouts*u.price;result.buyerRub+=buyouts*u.buyer;result.cost+=buyouts*u.cost;result.ads+=ads;result.log+=log;result.excess+=excess;result.preCredit+=preCredit;
+ }
+ result.credit=Math.min(result.excess*settings.credit/100,result.log+result.ads);
+ for(const z of result.rows){z.credit=result.excess>0?result.credit*z.excess/result.excess:0;z.net=z.preCredit+z.credit;z.perBuyout=z.buyouts>0?z.net/z.buyouts:null}
+ result.net=result.preCredit+result.credit-settings.fixed;
+ result.roi=result.cost>0?100*result.net/result.cost:null;
+ result.drr=result.sellerRub>0?100*result.ads/result.sellerRub:null;
+ result.tacos=result.orderedRub>0?100*result.ads/result.orderedRub:null;
+ return result;
+}
+function targetModel(rows,settings,target){
+ if(!Number.isFinite(target)||target<0||!rows.some(r=>r.daily>0&&r.q>0))return null;
+ const at=s=>planModel(rows,settings,s),zero=at(0),one=at(1);
+ if(!zero||!one)return null;if(zero.net>=target)return zero;
+ // Exactly solve the two linear sections of min(raw credit, eligible charges).
+ const preSlope=one.preCredit-zero.preCredit,rawSlope=one.excess*settings.credit/100,capSlope=one.log+one.ads-zero.log-zero.ads,intercept=zero.log+zero.ads;
+ const switchAt=rawSlope>capSlope?intercept/(rawSlope-capSlope):Infinity;
+ const firstSlope=preSlope+rawSlope,afterSlope=preSlope+capSlope;
+ if(firstSlope<=0)return null;
+ let scale=(target-zero.net)/firstSlope;
+ if(scale>switchAt){if(afterSlope<=0)return null;const turn=at(switchAt);if(!turn)return null;scale=switchAt+(target-turn.net)/afterSlope;}
+ return Number.isFinite(scale)&&scale>=0&&scale<=1000000?at(scale):null;
+}
+function boot(initial){
+ "use strict";
+ const $=id=>document.getElementById(id);
+ const copy=x=>JSON.parse(JSON.stringify(x));
+ const F=(x,n=0)=>x==null||!Number.isFinite(x)?"—":x.toLocaleString("ru-RU",{minimumFractionDigits:n,maximumFractionDigits:n});
+ const M=(x,n=0)=>x==null||!Number.isFinite(x)?"—":F(x,n)+" ₽";
+ const C=x=>x==null?"muted":x<0?"neg":"pos";
+ const sum=(arr,fn)=>arr.reduce((s,x)=>s+fn(x),0);
+ const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const number=(x,min=0,max=1000000000)=>typeof x==="number"&&Number.isFinite(x)&&x>=min&&x<=max;
+ const fromInput=e=>e.validity.badInput?-1:e.value.trim()===""?null:(!e.validity.valid||!Number.isFinite(e.valueAsNumber)?-1:e.valueAsNumber);
+ const storeKey="tamkar-unit-v2-20261215";
+ let snap=copy(initial),tab="compare",detailSKU=null;
+ function defaults(){
+  return {scope:"metal",discountMode:"history",lowDiscount:15,highDiscount:50,globalDrr:5,lowFee:23,highFee:51,minFee:1,tax:6,taxBase:"buyer",acq:0,acqBase:"buyer",credit:0,fixed:snap.fixed,reserve:snap.reserveSource.amount/snap.reserveSource.units,days:30,target:200000,adMode:"week",rows:snap.rows.map(x=>({a:x.a,cost:x.cost,side:Number(x.price>300),q:x.q,daily:x.daily,week:x.weeklyLimit,drr:null,sides:[0,1].map(i=>({price:x.prices[i],log:x.logs[i],manualBuyer:null,extra:0,logManual:false}))}))};
+ }
+ let s=defaults();
+ const editable=x=>x===null||typeof x==="number"&&Number.isFinite(x);
+ function validateSnapshot(v){try{return v?.format==="tamkar-unit-v2"&&typeof v.asOf==="string"&&typeof v.factPeriod==="string"&&typeof v.demandPeriod==="string"&&typeof v.historyPeriod==="string"&&typeof v.budgetSource==="string"&&number(v.fixed)&&number(v.reserveSource?.amount)&&number(v.reserveSource?.units,1)&&Array.isArray(v.rows)&&v.rows.length===initial.rows.length&&v.rows.every((r,i)=>r.a===initial.rows[i].a&&number(r.price,101)&&number(r.cost,0.01)&&number(r.q,0,100)&&number(r.daily)&&number(r.weeklyLimit)&&typeof r.qSource==="string"&&Array.isArray(r.prices)&&r.prices.length===2&&r.prices.every(x=>x===null||number(x,101))&&Array.isArray(r.logs)&&r.logs.length===2&&r.logs.every(x=>x===null||number(x))&&Array.isArray(r.logSources)&&r.logSources.length===2&&r.logSources.every(x=>typeof x==="string")&&Array.isArray(r.history)&&r.history.length===2&&r.history.every(h=>typeof h.period==="string"&&h.groups&&typeof h.groups==="object"&&Object.entries(h.groups).every(([p,bs])=>number(Number(p),1)&&Array.isArray(bs)&&bs.length<=100000&&bs.every(b=>number(b,1,Number(p)))))&&r.fact&&["orders","orderedRub","sold","ads","net","cost"].every(k=>editable(r.fact[k])))&&v.shopFact&&["orders","sold","orderedRub","ads","net","cost","pnl","otherPay","pnlCost","storage"].every(k=>editable(v.shopFact[k]));}catch{return false}}
+ function validateState(v){return !!(v&&["metal","all"].includes(v.scope)&&["history","scenario"].includes(v.discountMode)&&["week","rate"].includes(v.adMode)&&["buyer","seller"].includes(v.taxBase)&&["buyer","seller"].includes(v.acqBase)&&["lowDiscount","highDiscount","globalDrr","lowFee","highFee","minFee","tax","acq","credit","fixed","reserve","days","target"].every(k=>editable(v[k]))&&Array.isArray(v.rows)&&v.rows.length===snap.rows.length&&v.rows.every((r,i)=>r.a===snap.rows[i].a&&[0,1].includes(r.side)&&["cost","q","daily","week","drr"].every(k=>editable(r[k]))&&Array.isArray(r.sides)&&r.sides.length===2&&r.sides.every(t=>["price","log","manualBuyer","extra"].every(k=>editable(t[k]))&&typeof t.logManual==="boolean")));}
+ try{const saved=JSON.parse(localStorage.getItem(storeKey)||"null");if(validateSnapshot(saved?.snapshot)){snap=saved.snapshot;if(validateState(saved.state))s=saved.state;else s=defaults()}}catch{}
+ const base=a=>snap.rows.find(x=>x.a===a), row=a=>s.rows.find(x=>x.a===a);
+ const visible=()=>s.rows.filter(x=>s.scope==="all"||x.a<130);
+ const discount=(i)=>i?s.highDiscount:s.lowDiscount;
+ const calcSettings=()=>s;
+ function quote(r,i){
+  const v=r.sides[i],x=base(r.a),price=v.price,h=x.history[i];
+  if(v.manualBuyer!==null)return {buyers:[v.manualBuyer],label:"Вручную",source:"Цена покупателя введена вручную"};
+  if(!number(price,101))return {buyers:[],label:"—",source:"Введите цену"};
+  if(s.discountMode==="history"&&h){
+   const buyers=Object.entries(h.groups).flatMap(([p,bs])=>bs.map(b=>price*b/Number(p)));
+   if(buyers.length)return {buyers,label:"* "+buyers.length+" шт.",source:"Заказы "+h.period+"; цена покупателя пересчитана с каждого наблюдения, без усреднения комиссии заранее"};
+  }
+  const d=discount(i);
+  if(!number(d,0,99.99))return {buyers:[],label:"—",source:"Введите корректную скидку"};
+  return {buyers:[price*(1-d/100)],label:s.discountMode==="history"?"† сценарий":"Сценарий",source:s.discountMode==="history"?"Нет подходящих заказов. Использована заданная скидка.":"Условная скидка, не прогноз Ozon"};
+ }
+ function calc(r,i,includeReserve=false){
+  const v=r.sides[i],q=quote(r,i),p=v.price;
+  if(!number(p,101)||Number(p>300)!==i||!number(r.cost,0.01)||!number(v.log,0)||!number(v.extra,0)||(includeReserve&&!number(s.reserve,0)))return null;
+  return unitModel({price:p,buyers:q.buyers,cost:r.cost,log:v.log,extra:v.extra+(includeReserve?s.reserve:0)},calcSettings());
+ }
+ function rate(r){return r.drr===null?s.globalDrr:r.drr}
+ function compare(r,i){
+  const u=calc(r,i,true),d=rate(r);
+  if(!u||!number(d,0,100)||!number(s.credit,0,100))return null;
+  const ads=u.price*d/100,credit=Math.min(u.excess*s.credit/100,u.log+ads),net=u.preAd-ads+credit;
+  return {...u,ads,credit,net,roi:100*net/u.cost,margin:100*net/u.price};
+ }
+ function planRows(){return visible().map(r=>({a:r.a,daily:r.daily,q:r.q,week:r.week,drr:rate(r),unit:calc(r,r.side,true)}))}
+ function save(){try{localStorage.setItem(storeKey,JSON.stringify({snapshot:snap,state:s}));$("save").textContent="Изменения сохранены в этом браузере. Кабинет Ozon не изменяется."}catch{$("save").textContent="Локальное сохранение недоступно; экспортируйте JSON."}}
+ function inp(a,key,val,opts={}){
+  const i=opts.side,side=i==null?"":' data-side="'+i+'"',min=opts.min??0,max=opts.max??1000000000,step=opts.step??"any";
+  return '<input type="number" step="'+step+'" min="'+min+'" max="'+max+'" data-a="'+a+'" data-key="'+key+'"'+side+' aria-label="'+esc(a+" "+(opts.label??key)+(i==null?"":i?" выше 300":" до 300"))+'" class="'+(opts.cls??"")+'" value="'+esc(val??"")+'" placeholder="'+esc(opts.placeholder??"—")+'">';
+ }
+ function globalInput(key,label,min,max){
+  return '<label class="glabel">'+esc(label)+' <input data-global="'+key+'" type="number" step="any" min="'+min+'" max="'+max+'" value="'+esc(s[key]??"")+'"></label>';
+ }
+ function tabs(){
+  $("nav").innerHTML=[["compare","Сравнение цен"],["plan","План на месяц"],["fact","Факт за декабрь"]].map(([id,t])=>'<button class="tab '+(tab===id?"active":"")+'" aria-pressed="'+(tab===id)+'" data-tab="'+id+'">'+t+'</button>').join("");
+  $("hist").innerHTML=[["scenario","Сценарий"],["history","По заказам"]].map(([id,t])=>'<button class="'+(s.discountMode===id?"on":"")+'" aria-pressed="'+(s.discountMode===id)+'" data-discount="'+id+'">'+t+'</button>').join("");
+  $("scope").value=s.scope;
+  $("rates").innerHTML=globalInput("globalDrr","ДРР, %",0,100)+[0,5,10,15].map(x=>'<button class="'+(s.globalDrr===x?"on":"")+'" data-drr="'+x+'">'+x+'%</button>').join("")+globalInput("lowDiscount","Скидка до 300, %",0,99.99)+globalInput("highDiscount","Выше 300, %",0,99.99);
+  $("planbar").hidden=tab!=="plan";
+  $("comparebar").hidden=tab==="fact";
+  $("admode").value=s.adMode;
+ }
+ function render(){
+  tabs();
+  $("legend").textContent="Данные: "+snap.demandPeriod+" · заказы РНП; "+snap.historyPeriod+" · история цен; "+snap.factPeriod+" · финансовые операции. "+snap.budgetSource;
+  const rs=visible();
+  $("updated").textContent="Срез Dropzon "+snap.asOf+" · "+(s.scope==="all"?"12 действующих артикулов":"9 металлических артикулов")+" · не онлайн";
+  if(tab==="compare"){
+   $("board").innerHTML='<thead><tr><th colspan="3">На единицу</th><th colspan="5" class="band a start">101–300 ₽ · тариф '+F(s.lowFee,1)+'%</th><th colspan="5" class="band b start">Выше 300 ₽ · тариф '+F(s.highFee,1)+'%</th></tr><tr><th>Артикул</th><th>Себест., ₽</th><th>ДРР, %</th>'+[0,1].map(i=>'<th class="'+(i?"b":"a")+' start">Продавец, ₽</th><th>Покупатель, ₽</th><th>Логистика, ₽</th><th>Прибыль/выкуп, ₽</th><th>ROI, %</th>').join("")+'</tr></thead><tbody>'+rs.map(r=>{
+    const x=base(r.a);
+    return '<tr><td><button data-detail="'+r.a+'">'+r.a+'</button><small>Цена сейчас '+M(x.price)+'</small></td><td>'+inp(r.a,"cost",r.cost,{min:0.01,label:"себестоимость"})+'</td><td>'+inp(r.a,"drr",r.drr,{max:100,label:"ДРР",placeholder:F(s.globalDrr,1)})+'</td>'+[0,1].map(i=>{
+     const v=r.sides[i],q=quote(r,i),buyer=q.buyers.length?sum(q.buyers,b=>b)/q.buyers.length:null;
+     return '<td class="'+(i?"b":"a")+' start">'+inp(r.a,"price",v.price,{side:i,min:i?300.01:101,max:i?1000000:300,label:"цена продавца"})+'</td><td>'+inp(r.a,"buyer",v.manualBuyer===null?(buyer===null?null:Number(buyer.toFixed(2))):v.manualBuyer,{side:i,min:0.01,label:"цена покупателя",cls:"quote"})+'<small id="qs-'+r.a+'-'+i+'" title="'+esc(q.source)+'">'+esc(q.label)+'</small></td><td>'+inp(r.a,"log",v.log,{side:i,label:"логистика на выкуп"})+'<small title="'+esc(v.logManual?"Вручную":x.logSources[i])+'">'+(v.logManual?"Вручную":x.logSources[i].startsWith("Dropzon")?"Dropzon":"Оценка*")+'</small></td><td class="out" id="cp-'+r.a+'-'+i+'"></td><td id="roi-'+r.a+'-'+i+'"></td>';
+    }).join("")+'</tr>';
+   }).join("")+'</tbody>';
+  }else if(tab==="plan"){
+   $("board").innerHTML='<thead><tr><th>Артикул</th><th>Цена в плане</th><th>Продавец, ₽</th><th>Покупатель, ₽</th><th>Заказов в сутки</th><th>Выкуп, %</th><th>Выкупов за период</th><th>'+(s.adMode==="week"?"Расход в неделю, ₽":"ДРР на выкуп, %")+'</th><th>Прибыль/выкуп, ₽</th><th>Вклад за период, ₽</th></tr></thead><tbody>'+rs.map(r=>{
+    const x=base(r.a),q=quote(r,r.side),b=q.buyers.length?sum(q.buyers,z=>z)/q.buyers.length:null;
+    return '<tr><td><button data-detail="'+r.a+'">'+r.a+'</button><small>Лимит '+M(x.weeklyLimit)+'/нед.</small></td><td><div class="pick"><button class="'+(r.side===0?"yes0":"")+'" data-pick="0" data-a="'+r.a+'">≤300</button><button class="'+(r.side===1?"yes1":"")+'" data-pick="1" data-a="'+r.a+'">&gt;300</button></div></td><td>'+M(r.sides[r.side].price,2)+'</td><td id="pb-'+r.a+'">'+M(b,2)+'</td><td>'+inp(r.a,"daily",r.daily,{label:"заказов в сутки"})+'</td><td>'+inp(r.a,"q",r.q,{max:100,label:"выкуп"})+'<small title="'+esc(x.qSource)+'">Dropzon '+F(x.q,1)+'%</small></td><td id="pq-'+r.a+'"></td><td>'+(s.adMode==="week"?inp(r.a,"week",r.week,{label:"расход за неделю"}):inp(r.a,"drr",r.drr,{max:100,placeholder:F(s.globalDrr,1),label:"ДРР"}))+'</td><td id="pu-'+r.a+'"></td><td id="pn-'+r.a+'"></td></tr>';
+   }).join("")+'</tbody>';
+  }else{
+   $("board").innerHTML='<thead><tr><th>Артикул</th><th>Заказано, шт.</th><th>Продано, шт.</th><th>Реклама, ₽</th><th>Реклама/заказы, %</th><th>Чистая прибыль, ₽</th><th>На проданную шт., ₽</th></tr></thead><tbody>'+rs.map(r=>{
+    const x=base(r.a).fact;
+    return '<tr><td>'+r.a+'</td><td>'+F(x.orders)+'</td><td>'+F(x.sold)+'</td><td>'+M(x.ads)+'</td><td>'+F(x.orderedRub>0&&x.ads!=null?100*x.ads/x.orderedRub:null,2)+'</td><td class="'+C(x.net)+'">'+M(x.net)+'</td><td>'+M(x.sold>0&&x.net!=null?x.net/x.sold:null,2)+'</td></tr>';
+   }).join("")+'</tbody>';
+  }
+  refresh();
+ }
+ function cards(data){$("kpis").innerHTML=data.map(([label,val,desc,cls])=>'<section><span>'+esc(label)+'</span><b class="'+(cls??"")+'">'+esc(val)+'</b><small>'+esc(desc)+'</small></section>').join("")}
+ function show(id,txt,cls){const e=$(id);if(e){e.textContent=txt;if(cls)e.className=cls}}
+ function refresh(){
+  const rs=visible(),prs=planRows(),pl=planModel(prs,s);
+  $("risk").hidden=true;$("risk").textContent="";
+  if(tab==="compare"){
+   for(const r of rs)for(const i of [0,1]){
+    const q=quote(r,i),v=r.sides[i],z=compare(r,i),e=document.querySelector('[data-a="'+r.a+'"][data-key="buyer"][data-side="'+i+'"]');
+    if(e&&v.manualBuyer===null&&document.activeElement!==e){e.value=q.buyers.length? (sum(q.buyers,x=>x)/q.buyers.length).toFixed(2):"";}
+    const source=$("qs-"+r.a+"-"+i);if(source){source.textContent=q.label;source.title=q.source}
+    show("cp-"+r.a+"-"+i,z?F(z.net,2):"—","out "+C(z?.net));show("roi-"+r.a+"-"+i,z?F(z.roi,1):"—",C(z?.roi));
+   }
+   $("foot").textContent="Прибыль на один выкуп после указанной рекламы, налога и резерва; до общих постоянных расходов. * — историческая выборка или оценка логистики; † — скидка сценария из-за отсутствия заказов. Скидка и трафик не предсказываются. ДРР здесь применяется к одному выкупу, а месячный план использует выбранный отдельно режим рекламы. Логистика — оценка тарифной полки, не точное начисление для каждой новой цены. Для сравнения месячного результата выберите «План на месяц».";
+  }else if(tab==="plan"){
+   for(const r of rs){
+    const u=calc(r,r.side,true),z=pl?.rows.find(x=>x.a===r.a);
+    show("pb-"+r.a,M(u?.buyer,2));show("pq-"+r.a,F(z?.buyouts,1));show("pu-"+r.a,M(z?.perBuyout,2),C(z?.perBuyout));show("pn-"+r.a,M(z?.net),C(z?.net));
+   }
+   $("foot").textContent=pl?"Заказано "+F(pl.orders,1)+" шт. · ДРР к выкупленному обороту продавца "+F(pl.drr,2)+"% · рекламный расход к заказанному обороту "+F(pl.tacos,2)+"% · постоянные расходы "+M(s.fixed)+" вычитаются один раз. Условный зачёт услуг "+M(pl.credit)+" (не факт начисления).":"План не рассчитан: проверьте цены, логистику, выкуп, расход и прочие параметры. Пустое поле не считается нулём.";
+  }else{
+   const fs=rs.map(r=>base(r.a).fact),valid=fs.every(x=>x.net!=null&&x.ads!=null&&x.sold!=null&&x.orders!=null&&x.orderedRub!=null);
+   const ft=valid?{net:sum(fs,x=>x.net),sold:sum(fs,x=>x.sold),ads:sum(fs,x=>x.ads),orderedRub:sum(fs,x=>x.orderedRub)}:null;
+   cards([["Чистая прибыль SKU",M(ft?.net),"Сумма строк, без общих расходов кабинета",C(ft?.net)],["Продано",F(ft?.sold)+" шт.","Операции "+snap.factPeriod],["Реклама SKU",M(ft?.ads),"Финансовые начисления"],["Реклама/заказы",ft&&ft.orderedRub>0?F(100*ft.ads/ft.orderedRub,2)+"%":"—","Разные даты событий; справочно"]]);
+   $("foot").textContent="Dropzon «Экономика товаров», "+snap.factPeriod+". Заказы — по дате оформления, продажи и прибыль — по операциям. Не закрытый месяц. Итого всего кабинета отдельно: по товарам "+M(snap.shopFact.net)+", по P&L "+M(snap.shopFact.pnl)+". Разница представлений соответствует отдельным выплатам "+M(snap.shopFact.otherPay)+" за вычетом разницы себестоимости "+M(snap.shopFact.cost-snap.shopFact.pnlCost)+"; эти суммы повторно не прибавляем.";
+  }
+  if(tab!=="fact"){
+   cards([["Прогноз прибыли",M(pl?.net),"За "+F(s.days)+" дней после общих расходов",C(pl?.net)],["Ожидаемые выкупы",F(pl?.buyouts,1)+" шт.","При заданном объёме заказов"],["Реклама",M(pl?.ads),"Расход сценария, не обещание освоения"],["ROI",pl?.roi==null?"—":F(pl.roi,1)+"%","Прибыль / себестоимость выкупов",C(pl?.roi)]]);
+   const t=pl?targetModel(prs,s,s.target):null;
+   $("scens").innerHTML='<div class="scenario-card"><small>Цель чистой прибыли</small><b>'+M(s.target)+'</b><small>Ввод в «Тарифы и расходы»</small></div><div class="scenario-card"><small>Нужно заказов в сутки</small><b>'+F(t&&s.days>0?t.orders/s.days:null,1)+'</b><small>При той же структуре и заданном режиме рекламы</small></div><div class="scenario-card"><small>Разница до цели</small><b class="'+C(pl?pl.net-s.target:null)+'">'+M(pl?pl.net-s.target:null)+'</b><small>Условная модель, не прогноз спроса</small></div>';
+   const missing=prs.filter(x=>!x.unit||!number(x.daily)||!number(x.q,0,100)||(s.adMode==="week"?!number(x.week):!number(x.drr,0,100)));
+   const changed=rs.filter(r=>r.q!==base(r.a).q);
+   if(missing.length||!pl||changed.length){$("risk").hidden=false;$("risk").textContent=(missing.length?"Неполные поля плана: "+missing.map(x=>x.a).join(", ")+". ":"")+(!pl?"Расчёт всего плана невозможен до заполнения обязательных полей. ":"")+(changed.length?"Выкуп изменён у "+changed.map(x=>x.a).join(", ")+": логистика была оценена при исходном выкупе; поправьте её вручную.":"")}
+  }else $("scens").innerHTML="";
+  if(detailSKU!==null&&$("dlg").open&&$("dlg").dataset.kind==="detail")updateDetail();
+  save();
+ }
+ function dialog(title,html,kind){$("dialogTitle").textContent=title;$("dialogBody").innerHTML=html;$("dlg").dataset.kind=kind;if(!$("dlg").open)$("dlg").showModal()}
+ function settings(){
+  detailSKU=null;
+  dialog("Тарифы и расходы · сценарий",'<p>Все изменения — только в калькуляторе. Ставки по категории FBO из Dropzon; актуальность другой категории не предполагается.</p><div class="grid">'+globalInput("lowFee","Комиссия 101–300, %",0,100)+globalInput("highFee","Комиссия выше 300, %",0,100)+globalInput("minFee","Минимум от номинальной комиссии, %",0,100)+globalInput("tax","УСН, %",0,100)+'<label>База налога<select data-global-select="taxBase"><option value="buyer" '+(s.taxBase==="buyer"?"selected":"")+'>Цена покупателя (приближение)</option><option value="seller" '+(s.taxBase==="seller"?"selected":"")+'>Цена продавца (сценарий)</option></select></label>'+globalInput("acq","Дополнительный эквайринг, %",0,100)+'<label>База эквайринга<select data-global-select="acqBase"><option value="buyer" '+(s.acqBase==="buyer"?"selected":"")+'>Цена покупателя</option><option value="seller" '+(s.acqBase==="seller"?"selected":"")+'>Цена продавца</option></select></label>'+globalInput("credit","Условный зачёт остатка скидки, %",0,100)+globalInput("reserve","Резерв прочих услуг/выкуп, ₽",0,100000)+globalInput("fixed","Общие расходы за период, ₽",0,100000000)+globalInput("days","Горизонт, дней",1,365)+globalInput("target","Цель прибыли, ₽",0,100000000)+'</div><p class="subtle">Резерв по умолчанию: '+M(snap.reserveSource.amount)+' / '+F(snap.reserveSource.units)+' продаж = '+M(snap.reserveSource.amount/snap.reserveSource.units,2)+'. Это оценка хранения и обработки, проверьте пересечение с логистикой. Дополнительный эквайринг 0% не означает, что услуги бесплатны: он может входить в логистику. Введите его только если начисляется отдельно. Условный зачёт не превышает остаток скидки и моделируемые услуги; точный зачёт кабинета неизвестен. В режиме «Металл» общие расходы назначаются целиком на выбранную группу, их можно изменить.</p>',"settings");
+ }
+ function openDetail(a){
+  detailSKU=a;const r=row(a),x=base(a);
+  dialog("Артикул "+a+" · разбор на выкуп",'<p>Цена продавца и покупателя — разные величины. При изменении цены или логистики обновляется расчёт, а не кабинет Ozon.</p><div class="detail-grid">'+[0,1].map(i=>'<div class="subtle"><b>'+(i?"Выше 300 ₽":"До 300 ₽")+'</b><label>Прочие расходы дополнительно, ₽'+inp(a,"extra",r.sides[i].extra,{side:i,label:"доп. расходы"})+'</label><label>Цена покупателя вручную, ₽'+inp(a,"buyer",r.sides[i].manualBuyer,{side:i,min:0.01,label:"цена покупателя вручную"})+'</label><button data-clearbuyer="'+i+'" data-a="'+a+'">Вернуть автоматическую цену</button></div>').join("")+'</div><div class="scroll"><table><thead><tr><th>На выкуп</th><th class="a">101–300 ₽</th><th class="b">Выше 300 ₽</th></tr></thead><tbody id="detail-table"></tbody></table></div><p class="subtle">Логистика текущей полки: Dropzon; альтернативная — исторический ориентир или ручной ввод. Выкуп '+F(x.q,1)+'%: '+esc(x.qSource)+'.</p><p id="detailPlan"></p>',"detail");
+  updateDetail();
+ }
+ function updateDetail(){
+  const r=row(detailSKU);if(!r||!$("detail-table"))return;
+  const z=[compare(r,0),compare(r,1)];
+  const fields=[["price","Цена продавца"],["buyer","Цена покупателя"],["nominal","Номинальная комиссия"],["fee","Комиссия после скидки"],["excess","Остаток скидки сверх комиссии"],["cost","Себестоимость"],["log","Логистика с невыкупами"],["acquiring","Доп. эквайринг"],["tax","Налог"],["ads","Реклама (по ДРР)"],["extra","Прочие + резерв"],["credit","Условный зачёт услуг"],["net","Прибыль на выкуп"],["roi","ROI, %"]];
+  $("detail-table").innerHTML=fields.map(([k,label])=>'<tr><td>'+label+'</td>'+z.map(u=>'<td>'+ (k==="roi"?F(u?.[k],1):M(u?.[k],2))+'</td>').join("")+'</tr>').join("");
+  const pl=planModel(planRows(),s),v=pl?.rows.find(x=>x.a===r.a);
+  $("detailPlan").textContent="В выбранном плане: расход "+M(v?.ads)+", ожидаемые выкупы "+F(v?.buyouts,1)+", вклад после рекламы "+M(v?.net)+". Сумма общих расходов в эту строку не распределена.";
+ }
+ function preset(which){
+  if(which==="plan"){const scope=s.scope;s=defaults();s.scope=scope;tab="plan"}
+  else if(which==="low"||which==="high"){for(const r of visible()){r.side=which==="low"?0:1;if(which==="low"&&r.sides[0].price!==300){r.sides[0].price=300;r.sides[0].manualBuyer=null}}}
+  else if(which==="now"){for(const r of visible()){const x=base(r.a),i=Number(x.price>300);r.side=i;r.sides[i].price=x.price;r.sides[i].log=x.logs[i];r.sides[i].manualBuyer=null;r.sides[i].logManual=false}}
+  render();
+ }
+ function resetAll(){if(confirm("Сбросить сценарий к последнему загруженному снимку? Фактические данные останутся.")){s=defaults();tab="compare";render()}}
+ function download(name,contents,type){const url=URL.createObjectURL(new Blob([contents],{type})),a=document.createElement("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+ function csv(){
+  const pl=planModel(planRows(),s);
+  if(!pl){alert("План не рассчитан. Заполните обязательные поля.");return}
+  const head=["Артикул","Цена продавца","Цена покупателя","Заказы за период","Выкупы","Расход рекламы","Вклад SKU без общих расходов","Режим","Дней"];
+  const rows=pl.rows.map(z=>{const r=row(z.a),u=calc(r,r.side,true);return [z.a,u.price,u.buyer,z.orders,z.buyouts,z.ads,z.net,s.adMode,s.days]});
+  const csv=[head,...rows,["Итого","","",pl.orders,pl.buyouts,pl.ads,pl.net,"После общих расходов",s.days]].map(r=>r.map(x=>String(x??"").replaceAll('"','""')).map(x=>'"'+x+'"').join(";")).join("\r\n");
+  download("TAMKAR-plan.csv","\uFEFF"+csv,"text/csv;charset=utf-8");
+ }
+ function importBox(){
+  detailSKU=null;
+  dialog("Данные Dropzon · импорт и резервная копия",'<p>Импорт не подключается к API из браузера и не требует ключа. Можно загрузить JSON get_unit_economics (все 12 действующих артикулов) или резервную копию калькулятора. При импорте юнит-экономики меняются только цены, себестоимость, логистика текущей полки и выкуп; факт и история сохраняют старые даты.</p><input id="importfile" type="file" accept=".json,application/json"><textarea id="importtext" aria-label="JSON для импорта" placeholder="Вставьте JSON"></textarea><p><label>Дата полученной выгрузки <input type="date" id="importdate"></label></p><button id="applyimport" class="primary">Проверить и загрузить</button> <button id="exportjson">Скачать JSON</button><p id="importresult" aria-live="polite"></p>',"import");
+  $("importfile").onchange=async e=>{const f=e.target.files[0];if(f&&f.size<5000000)$("importtext").value=await f.text();else $("importresult").textContent="Файл отсутствует или больше 5 МБ."};
+  $("exportjson").onclick=()=>download("TAMKAR-unit-backup.json",JSON.stringify({format:"tamkar-unit-backup-v2",snapshot:snap,state:s},null,2),"application/json");
+  $("applyimport").onclick=()=>{
+   try{
+    let j=JSON.parse($("importtext").value);
+    if(j.format==="tamkar-unit-backup-v2"){
+     if(!validateSnapshot(j.snapshot)||!validateState(j.state))throw Error("Несовместимая резервная копия");
+     if(!confirm("Заменить локальный снимок и сценарий резервной копией?"))return;
+     snap=copy(j.snapshot);s=copy(j.state);
+    }else{
+     if(j.text&&typeof j.text==="string")j=JSON.parse(j.text);
+     if(!Array.isArray(j.items))throw Error("Нужен JSON get_unit_economics с items");
+     if(j.next_offset!=null)throw Error("Выгрузка неполная: объедините страницы");
+     const d=$("importdate").value;if(!d)throw Error("Укажите дату выгрузки");
+     const xs=snap.rows.map(x=>{const matches=j.items.filter(y=>Number(y.article)===x.a);if(matches.length!==1)throw Error("Нет однозначной строки "+x.a);const y=matches[0];if(y.scheme!=="fbo"||!number(y.price_rub,101)||!number(y.cost_rub,0.01)||!number(y.logistics_rub,0)||!number(y.redemption_pct,0,100))throw Error("Неполные поля "+x.a);return y});
+     if(!confirm("Обновить данные 12 SKU и сбросить сценарий? Факт, лимиты и исторические заказы сохранят прежние даты."))return;
+     const next=copy(snap);next.rows.forEach((x,i)=>{const y=xs[i],b=Number(y.price_rub>300);x.logSources=x.logSources.map(t=>t.startsWith("Dropzon")?"Предыдущая оценка · "+snap.asOf:t);x.price=y.price_rub;x.cost=y.cost_rub;x.q=y.redemption_pct;x.qSource=y.redemption_source;x.prices[b]=y.price_rub;x.logs[b]=y.logistics_rub;x.logSources[b]="Dropzon · импорт "+d;x.serviceNet=y.net_profit_rub});
+     next.asOf=d.split("-").reverse().join(".");snap=next;s=defaults();
+    }
+    $("dlg").close();render();
+   }catch(e){$("importresult").textContent="Не загружено: "+e.message}
+  };
+ }
+ $("nav").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b){tab=b.dataset.tab;render()}});
+ $("hist").addEventListener("click",e=>{const b=e.target.closest("[data-discount]");if(b){s.discountMode=b.dataset.discount;for(const r of visible())for(const v of r.sides)v.manualBuyer=null;render()}});
+ $("rates").addEventListener("click",e=>{const b=e.target.closest("[data-drr]");if(b){s.globalDrr=Number(b.dataset.drr);for(const r of visible())r.drr=null;render()}});
+ $("scope").onchange=e=>{s.scope=e.target.value;render()};
+ $("admode").onchange=e=>{s.adMode=e.target.value;render()};
+ $("board").addEventListener("click",e=>{const d=e.target.closest("[data-detail]");if(d)openDetail(Number(d.dataset.detail));const p=e.target.closest("[data-pick]");if(p){row(Number(p.dataset.a)).side=Number(p.dataset.pick);render()}});
+ $("dialogBody").addEventListener("click",e=>{const b=e.target.closest("[data-clearbuyer]");if(b){const a=Number(b.dataset.a);row(a).sides[Number(b.dataset.clearbuyer)].manualBuyer=null;render();openDetail(a)}});
+ function edit(e){
+  const el=e.target;if(el.dataset.global){s[el.dataset.global]=fromInput(el);refresh();return}
+  const a=Number(el.dataset.a),k=el.dataset.key;if(!k||!row(a))return;
+  const r=row(a),v=fromInput(el);
+  if(el.dataset.side!=null){const t=r.sides[Number(el.dataset.side)];if(k==="buyer")t.manualBuyer=v;else {t[k]=v;if(k==="log")t.logManual=true}}else r[k]=v;
+  refresh();
+ }
+ document.addEventListener("input",edit);
+ document.addEventListener("focusout",e=>{if(e.target.dataset.key==="buyer"&&e.target.dataset.side!=null){const r=row(Number(e.target.dataset.a));if(r?.sides[Number(e.target.dataset.side)].manualBuyer===null)refresh()}});
+ document.addEventListener("change",e=>{if(e.target.dataset.globalSelect){s[e.target.dataset.globalSelect]=e.target.value;refresh()}});
+ $("dlg").addEventListener("close",()=>{detailSKU=null;render()});
+ $("close").onclick=()=>$("dlg").close();
+ $("settings").onclick=settings;$("today").onclick=()=>preset("plan");$("reset").onclick=resetAll;$("export").onclick=csv;$("import").onclick=importBox;
+ document.querySelectorAll("[data-preset]").forEach(b=>b.onclick=()=>preset(b.dataset.preset));
+ $("legend").textContent="Данные: "+snap.demandPeriod+" · заказы РНП; "+snap.historyPeriod+" · оплаченные рублёвые заказы без отмен, соотношение B/P; "+snap.factPeriod+" · финансы по операциям. Сценарий по лимитам: "+snap.budgetSource;
+ render();
+}
+(function(){
+ const $=id=>document.getElementById(id), key="tamkar-unit-v2-20261215";
+ function valid(s){return s&&s.format==="tamkar-unit-v2"&&Array.isArray(s.rows)&&s.rows.length===12&&s.rows.every((r,i)=>r.a===[110,115,116,117,118,119,120,125,126,130,140,145][i]&&Number.isFinite(r.cost)&&r.cost>0&&Number.isFinite(r.price)&&r.price>=101&&Array.isArray(r.prices)&&r.prices.length===2&&Array.isArray(r.logs)&&r.logs.length===2&&Array.isArray(r.logSources)&&r.logSources.length===2&&Array.isArray(r.history)&&r.history.length===2&&r.history.every(x=>typeof x.period==="string"&&x.groups&&typeof x.groups==="object")&&r.fact)&&s.shopFact&&s.reserveSource&&s.reserveSource.units>0;}
+ function start(s,backup){
+  if(!valid(s))throw Error("Нужен файл unit-calculator-data.json или совместимая резервная копия.");
+  if(backup){try{localStorage.setItem(key,JSON.stringify({snapshot:s,state:backup.state}))}catch{}}
+  $("private-loader").hidden=true;$("private-app").hidden=false;
+  try{boot(s)}catch(e){$("private-loader").hidden=false;$("private-app").hidden=true;throw e}
+ }
+ function load(str){try{let x=JSON.parse(str);if(x.format==="tamkar-unit-backup-v2")start(x.snapshot,x);else{try{localStorage.removeItem(key)}catch{}start(x,null)}}catch(e){$("private-error").textContent="Не загружено: "+e.message}}
+ $("private-file").onchange=async e=>{const f=e.target.files[0];if(!f||f.size>5000000){$("private-error").textContent="Выберите JSON до 5 МБ.";return}try{load(await f.text())}catch(e){$("private-error").textContent=e.message}};
+ $("private-paste").onclick=()=>load($("private-text").value);
+ try{const saved=JSON.parse(localStorage.getItem(key)||"null");if(valid(saved?.snapshot))start(saved.snapshot,saved)}catch(e){$("private-error").textContent="Сохранённые данные не открылись. Загрузите файл заново."}
+})();</script></body></html>
