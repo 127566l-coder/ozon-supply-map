@@ -1,11 +1,11 @@
 {
   "format": "tamkar-calculator-v51",
-  "priceUpdated": "15.12.2026 21:55 МСК",
-  "orderFrom": "2026-12-08",
-  "orderTo": "2026-12-14",
+  "priceUpdated": "16.12.2026 18:56 МСК",
+  "orderFrom": "2026-12-09",
+  "orderTo": "2026-12-15",
   "orderDays": 7,
   "financeFrom": "2026-12-01",
-  "financeTo": "2026-12-14",
+  "financeTo": "2026-12-15",
   "rows": [
     {
       "a": 110,
@@ -13,16 +13,16 @@
       "cost": 89,
       "logs": [
         39,
-        113
+        114
       ],
       "logSource": [
         "Dropzon, предыдущий снимок при цене до 300",
         "Dropzon, текущая цена"
       ],
-      "q": 88.5,
-      "orders": 149,
-      "sold": 191,
-      "storage": 842,
+      "q": 88.6,
+      "orders": 151,
+      "sold": 207,
+      "storage": 872,
       "observed": [
         {
           "date": "2026-12-10",
@@ -32,11 +32,11 @@
           "orders": 31
         },
         {
-          "date": "2026-12-14",
-          "p": 759,
-          "b": 349,
-          "coinvest": 54,
-          "orders": 19
+          "date": "2026-12-16",
+          "p": 875,
+          "b": 303,
+          "coinvest": 65.4,
+          "orders": 5
         }
       ],
       "marketingPrice": null
@@ -54,16 +54,16 @@
         "Условная оценка модели"
       ],
       "q": 85,
-      "orders": 18,
-      "sold": 28,
-      "storage": 187,
+      "orders": 19,
+      "sold": 32,
+      "storage": 202,
       "observed": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "p": 300,
           "b": 282,
           "coinvest": 6,
-          "orders": 1
+          "orders": 3
         },
         null
       ],
@@ -82,16 +82,16 @@
         "Условная оценка модели"
       ],
       "q": 93.3,
-      "orders": 42,
-      "sold": 62,
+      "orders": 45,
+      "sold": 66,
       "storage": 391,
       "observed": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "p": 300,
-          "b": 216,
-          "coinvest": 28,
-          "orders": 5
+          "b": 156,
+          "coinvest": 48,
+          "orders": 8
         },
         null
       ],
@@ -102,16 +102,16 @@
       "price": 300,
       "cost": 69,
       "logs": [
-        39,
+        38,
         95
       ],
       "logSource": [
         "Dropzon, текущая цена",
         "Условная оценка модели"
       ],
-      "q": 85.3,
-      "orders": 13,
-      "sold": 14,
+      "q": 85.9,
+      "orders": 11,
+      "sold": 17,
       "storage": 92,
       "observed": [
         {
@@ -131,16 +131,16 @@
       "cost": 103,
       "logs": [
         40,
-        110
+        111
       ],
       "logSource": [
         "Оценка аналога",
         "Dropzon, текущая цена"
       ],
-      "q": 89.9,
+      "q": 89.5,
       "orders": 8,
-      "sold": 11,
-      "storage": 13,
+      "sold": 12,
+      "storage": 28,
       "observed": [
         null,
         {
@@ -159,15 +159,15 @@
       "cost": 89,
       "logs": [
         36,
-        111
+        115
       ],
       "logSource": [
         "Dropzon, предыдущий снимок при цене до 300",
         "Dropzon, текущая цена"
       ],
-      "q": 90,
-      "orders": 31,
-      "sold": 24,
+      "q": 88.1,
+      "orders": 30,
+      "sold": 27,
       "storage": 77,
       "observed": [
         {
@@ -199,9 +199,9 @@
         "Dropzon, предыдущий снимок при цене до 300",
         "Dropzon, текущая цена"
       ],
-      "q": 89.2,
-      "orders": 21,
-      "sold": 27,
+      "q": 89.4,
+      "orders": 19,
+      "sold": 30,
       "storage": 85,
       "observed": [
         {
@@ -234,16 +234,16 @@
         "Условная оценка модели"
       ],
       "q": 89.4,
-      "orders": 17,
+      "orders": 21,
       "sold": 14,
       "storage": 176,
       "observed": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "p": 300,
-          "b": 270,
-          "coinvest": 10,
-          "orders": 6
+          "b": 284,
+          "coinvest": 5.3,
+          "orders": 2
         },
         null
       ],
@@ -255,15 +255,15 @@
       "cost": 91,
       "logs": [
         40,
-        110
+        111
       ],
       "logSource": [
         "Оценка аналога",
         "Dropzon, текущая цена"
       ],
-      "q": 91.6,
-      "orders": 18,
-      "sold": 20,
+      "q": 91.5,
+      "orders": 19,
+      "sold": 26,
       "storage": 64,
       "observed": [
         null,
@@ -289,17 +289,17 @@
         "Dropzon, текущая цена",
         "Нет данных"
       ],
-      "q": 81.9,
-      "orders": 51,
-      "sold": 61,
-      "storage": 215,
+      "q": 81.7,
+      "orders": 66,
+      "sold": 64,
+      "storage": 230,
       "observed": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "p": 175,
-          "b": 135,
-          "coinvest": 22.9,
-          "orders": 18
+          "b": 45,
+          "coinvest": 74.3,
+          "orders": 14
         },
         null
       ],
@@ -310,24 +310,24 @@
       "price": 175,
       "cost": 40,
       "logs": [
-        29,
+        30,
         null
       ],
       "logSource": [
         "Dropzon, текущая цена",
         "Нет данных"
       ],
-      "q": 91.6,
-      "orders": 28,
-      "sold": 95,
-      "storage": 425,
+      "q": 90.1,
+      "orders": 59,
+      "sold": 96,
+      "storage": 440,
       "observed": [
         {
-          "date": "2026-12-13",
-          "p": 199,
-          "b": 144,
-          "coinvest": 27.6,
-          "orders": 5
+          "date": "2026-12-16",
+          "p": 175,
+          "b": 45,
+          "coinvest": 74.3,
+          "orders": 67
         },
         null
       ],
@@ -345,23 +345,23 @@
         "Dropzon, текущая цена",
         "Нет данных"
       ],
-      "q": 89.9,
-      "orders": 8,
-      "sold": 35,
-      "storage": 711,
+      "q": 89.8,
+      "orders": 20,
+      "sold": 37,
+      "storage": 760,
       "observed": [
         {
-          "date": "2026-12-15",
-          "p": 169,
-          "b": 107,
-          "coinvest": 36.7,
-          "orders": 9
+          "date": "2026-12-16",
+          "p": 175,
+          "b": 46,
+          "coinvest": 73.7,
+          "orders": 14
         },
         null
       ],
       "marketingPrice": null
     }
   ],
-  "buyerUpdated": "Скидки по сопоставимым заказам 07–15.12, проверка 15.12 в 22:06 МСК. Цены витрины не получены. 110, 140 и 145: последние дневные суммы смешанных цен не использованы; для 145 сохранено ранее полученное сопоставимое наблюдение 15.12 (9 шт.).",
-  "revision": 3
+  "buyerUpdated": "Скидки по сопоставимым заказам 07–16.12, проверка 16.12 в 19:03 МСК. 16.12 — неполный день. Цены витрины не получены (current_marketing_price = null). При отсутствии свежих сопоставимых заказов — последнее наблюдение в той же полке; перенос B/P на новую цену — оценка.",
+  "revision": 4
 }
