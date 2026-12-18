@@ -1020,9 +1020,255 @@
     }
   ],
   "buyerUpdated": "Цены по заказам 10–18.12; 18.12 — неполный день. Dropzon не передаёт цены витрины. Скрин владельца 18.12 доступен отдельным режимом для 110, 130, 140 и 145; при смене цены перенос B/P — сценарная оценка. Новинки с зеркалом: нет наблюдений; скидка и низкая логистика — допущения.",
-  "revision": 7,
+  "revision": 8,
   "recentFrom": "2026-12-16",
   "recentTo": "2026-12-17",
   "stockUpdated": "18.12.2026 12:55 МСК",
-  "shelfUpdated": "2026-12-18"
+  "shelfUpdated": "2026-12-18",
+  "funnelPeriods": {
+    "march": {
+      "label": "Март 2026 · Statistics",
+      "days": 31,
+      "rows": {
+        "110": {
+          "spend": 42260.35825,
+          "views": 294183.0,
+          "clicks": 13142.0,
+          "carts": 1462.0,
+          "own": 429.0,
+          "models": 147.0,
+          "ownRevenue": 300399.0
+        },
+        "130": {
+          "spend": 42481.650328,
+          "views": 101584.0,
+          "clicks": 6232.0,
+          "carts": 931.0,
+          "own": 358.0,
+          "models": 27.0,
+          "ownRevenue": 106891.0
+        },
+        "115": {
+          "spend": 18941.997484,
+          "views": 22885.0,
+          "clicks": 2267.0,
+          "carts": 209.0,
+          "own": 75.0,
+          "models": 32.0,
+          "ownRevenue": 32893.0
+        }
+      },
+      "shop": {
+        "ordered": 2995.0,
+        "buyerAmount": 768749.0,
+        "views": 1233459.0,
+        "visits": 78467.0,
+        "carts": 7174.0,
+        "clickSpend": 103684.006062,
+        "ozzSpend": 103218.14,
+        "adViews": 418652.0,
+        "clicks": 21641.0,
+        "adCarts": 2602.0,
+        "own": 885.0,
+        "models": 217.0
+      }
+    },
+    "april": {
+      "label": "Апрель 2026 · Statistics",
+      "days": 30,
+      "rows": {
+        "117": {
+          "spend": 8277.967082,
+          "views": 79639.0,
+          "clicks": 3211.0,
+          "carts": 313.0,
+          "own": 53.0,
+          "models": 37.0,
+          "ownRevenue": 18300.0
+        },
+        "110": {
+          "spend": 38784.870853,
+          "views": 215815.0,
+          "clicks": 10437.0,
+          "carts": 1087.0,
+          "own": 286.0,
+          "models": 107.0,
+          "ownRevenue": 188213.0
+        },
+        "130": {
+          "spend": 32954.101546000005,
+          "views": 344122.0,
+          "clicks": 13879.0,
+          "carts": 1752.0,
+          "own": 502.0,
+          "models": 58.0,
+          "ownRevenue": 129591.0
+        },
+        "140": {
+          "spend": 27936.578441999998,
+          "views": 259289.0,
+          "clicks": 9670.0,
+          "carts": 1148.0,
+          "own": 374.0,
+          "models": 12.0,
+          "ownRevenue": 97454.0
+        },
+        "116": {
+          "spend": 1213.044053,
+          "views": 22996.0,
+          "clicks": 802.0,
+          "carts": 59.0,
+          "own": 10.0,
+          "models": 12.0,
+          "ownRevenue": 5500.0
+        },
+        "119": {
+          "spend": 2171.997636,
+          "views": 2745.0,
+          "clicks": 115.0,
+          "carts": 8.0,
+          "own": 0.0,
+          "models": 0.0,
+          "ownRevenue": 0.0
+        },
+        "120": {
+          "spend": 2215.094436,
+          "views": 5188.0,
+          "clicks": 175.0,
+          "carts": 4.0,
+          "own": 1.0,
+          "models": 2.0,
+          "ownRevenue": 685.0
+        },
+        "118": {
+          "spend": 1303.090049,
+          "views": 3830.0,
+          "clicks": 160.0,
+          "carts": 8.0,
+          "own": 1.0,
+          "models": 0.0,
+          "ownRevenue": 799.0
+        },
+        "125": {
+          "spend": 552.784413,
+          "views": 632.0,
+          "clicks": 26.0,
+          "carts": 3.0,
+          "own": 0.0,
+          "models": 0.0,
+          "ownRevenue": 0.0
+        },
+        "115": {
+          "spend": 1297.705144,
+          "views": 7909.0,
+          "clicks": 249.0,
+          "carts": 24.0,
+          "own": 5.0,
+          "models": 2.0,
+          "ownRevenue": 1495.0
+        },
+        "126": {
+          "spend": 3910.457669,
+          "views": 11961.0,
+          "clicks": 502.0,
+          "carts": 43.0,
+          "own": 8.0,
+          "models": 2.0,
+          "ownRevenue": 5270.0
+        }
+      },
+      "shop": {
+        "ordered": 3046.0,
+        "buyerAmount": 696925.0,
+        "views": 1686330.0,
+        "visits": 95167.0,
+        "carts": 8521.0,
+        "clickSpend": 120617.691323,
+        "ozzSpend": 44948.560000000005,
+        "adViews": 954126.0,
+        "clicks": 39226.0,
+        "adCarts": 4449.0,
+        "own": 1244.0,
+        "models": 233.0
+      }
+    },
+    "dec": {
+      "label": "01–12.12.2026 · Statistics",
+      "days": 12,
+      "rows": {
+        "110": {
+          "spend": 18176.0,
+          "views": 43188.0,
+          "clicks": 3785.0,
+          "carts": 502.0,
+          "own": 135.0,
+          "models": 55.0,
+          "ownRevenue": 67330.0
+        },
+        "116": {
+          "spend": 327.08,
+          "views": 1813.0,
+          "clicks": 144.0,
+          "carts": 16.0,
+          "own": 4.0,
+          "models": 2.0,
+          "ownRevenue": 1200.0
+        },
+        "119": {
+          "spend": 132.95,
+          "views": 558.0,
+          "clicks": 19.0,
+          "carts": 2.0,
+          "own": 0.0,
+          "models": 0.0,
+          "ownRevenue": 0.0
+        },
+        "120": {
+          "spend": 513.21,
+          "views": 1007.0,
+          "clicks": 70.0,
+          "carts": 6.0,
+          "own": 1.0,
+          "models": 0.0,
+          "ownRevenue": 700.0
+        },
+        "126": {
+          "spend": 1303.1,
+          "views": 4061.0,
+          "clicks": 185.0,
+          "carts": 19.0,
+          "own": 3.0,
+          "models": 2.0,
+          "ownRevenue": 2334.0
+        },
+        "130": {
+          "spend": 6690.72,
+          "views": 26934.0,
+          "clicks": 1241.0,
+          "carts": 188.0,
+          "own": 33.0,
+          "models": 1.0,
+          "ownRevenue": 5918.0
+        },
+        "140": {
+          "spend": 51.71,
+          "views": 739.0,
+          "clicks": 29.0,
+          "carts": 6.0,
+          "own": 24.0,
+          "models": 2.0,
+          "ownRevenue": 4622.0
+        },
+        "145": {
+          "spend": 3349.49,
+          "views": 16775.0,
+          "clicks": 649.0,
+          "carts": 88.0,
+          "own": 24.0,
+          "models": 2.0,
+          "ownRevenue": 4439.0
+        }
+      }
+    }
+  }
 }
