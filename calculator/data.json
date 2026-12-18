@@ -54,7 +54,9 @@
         "b": 525,
         "kind": "shelf"
       },
-      "competitorBuyer": 297
+      "competitorBuyer": 297,
+      "strategyOrders": 26,
+      "strategyExcluded": 0
     },
     {
       "a": 115,
@@ -98,7 +100,9 @@
         "orders": 92,
         "previous": 4,
         "note": "Всплеск, причина и выкуп не подтверждены. Исключён из двухдневной базы; в 7-дневной базе оставлен как факт заказов."
-      }
+      },
+      "strategyOrders": 97,
+      "strategyExcluded": 92
     },
     {
       "a": 116,
@@ -134,7 +138,9 @@
         9,
         9
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 24,
+      "strategyExcluded": 0
     },
     {
       "a": 117,
@@ -170,7 +176,9 @@
         2,
         2
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 4,
+      "strategyExcluded": 0
     },
     {
       "a": 118,
@@ -206,7 +214,9 @@
         0,
         2
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 2,
+      "strategyExcluded": 0
     },
     {
       "a": 119,
@@ -248,7 +258,9 @@
         1,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 1,
+      "strategyExcluded": 0
     },
     {
       "a": 120,
@@ -290,7 +302,9 @@
         1,
         2
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 3,
+      "strategyExcluded": 0
     },
     {
       "a": 125,
@@ -326,7 +340,9 @@
         4,
         7
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 17,
+      "strategyExcluded": 0
     },
     {
       "a": 126,
@@ -362,7 +378,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 2,
+      "strategyExcluded": 0
     },
     {
       "a": 130,
@@ -404,7 +422,9 @@
         "p": 175,
         "b": 126,
         "kind": "shelf"
-      }
+      },
+      "strategyOrders": 90,
+      "strategyExcluded": 0
     },
     {
       "a": 140,
@@ -446,7 +466,9 @@
         "p": 175,
         "b": 126,
         "kind": "shelf"
-      }
+      },
+      "strategyOrders": 177,
+      "strategyExcluded": 0
     },
     {
       "a": 145,
@@ -488,7 +510,9 @@
         "p": 175,
         "b": 128,
         "kind": "shelf"
-      }
+      },
+      "strategyOrders": 55,
+      "strategyExcluded": 0
     },
     {
       "a": 200,
@@ -521,7 +545,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 201,
@@ -554,7 +580,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 202,
@@ -587,7 +615,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 203,
@@ -620,7 +650,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 220,
@@ -653,7 +685,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 221,
@@ -686,7 +720,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 222,
@@ -719,7 +755,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 223,
@@ -752,7 +790,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 240,
@@ -785,7 +825,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 241,
@@ -818,7 +860,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 242,
@@ -851,7 +895,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 243,
@@ -884,7 +930,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 260,
@@ -917,7 +965,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 261,
@@ -950,7 +1000,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 262,
@@ -983,7 +1035,9 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     },
     {
       "a": 263,
@@ -1016,11 +1070,13 @@
         0,
         0
       ],
-      "excludedRecentIndices": []
+      "excludedRecentIndices": [],
+      "strategyOrders": 0,
+      "strategyExcluded": 0
     }
   ],
   "buyerUpdated": "Цены по заказам 10–18.12; 18.12 — неполный день. Dropzon не передаёт цены витрины. Скрин владельца 18.12 доступен отдельным режимом для 110, 130, 140 и 145; при смене цены перенос B/P — сценарная оценка. Новинки с зеркалом: нет наблюдений; скидка и низкая логистика — допущения.",
-  "revision": 8,
+  "revision": 9,
   "recentFrom": "2026-12-16",
   "recentTo": "2026-12-17",
   "stockUpdated": "18.12.2026 12:55 МСК",
@@ -1270,5 +1326,249 @@
         }
       }
     }
+  },
+  "strategyPeriod": {
+    "from": "2026-12-15",
+    "to": "2026-12-17",
+    "days": 3,
+    "note": "15.12 переходный день, 16–17.12 CPC расход 0; 92 ед. 115 от 17.12 исключены только из расчётного состава продаж."
+  },
+  "recentComparisons": [
+    {
+      "from": "2026-12-15",
+      "to": "2026-12-17",
+      "orders": 498,
+      "sellerOrders": 124035,
+      "margin": 34324,
+      "factDays": 0,
+      "planDays": 3,
+      "adSpend": 1675,
+      "clickSpend": 728,
+      "ozzSpend": 947,
+      "coinvest": 46.3,
+      "tacos": 1.4,
+      "views": null,
+      "visits": null
+    },
+    {
+      "from": "2026-12-11",
+      "to": "2026-12-17",
+      "orders": 726,
+      "sellerOrders": 246965,
+      "margin": 45324,
+      "factDays": 2,
+      "planDays": 5,
+      "adSpend": 19582,
+      "clickSpend": 18589,
+      "ozzSpend": 993,
+      "coinvest": 48,
+      "tacos": 7.9,
+      "views": null,
+      "visits": null
+    },
+    {
+      "from": "2026-12-04",
+      "to": "2026-12-17",
+      "orders": 1074,
+      "sellerOrders": 356130,
+      "margin": 60488,
+      "factDays": 9,
+      "planDays": 5,
+      "adSpend": 35225,
+      "clickSpend": 33893,
+      "ozzSpend": 1332,
+      "coinvest": 43.1,
+      "tacos": 9.9,
+      "views": null,
+      "visits": null
+    },
+    {
+      "from": "2026-11-20",
+      "to": "2026-12-17",
+      "orders": 1655,
+      "sellerOrders": 603952,
+      "margin": 97242,
+      "factDays": 23,
+      "planDays": 5,
+      "adSpend": 62319,
+      "clickSpend": 58781,
+      "ozzSpend": 3538,
+      "coinvest": 42.8,
+      "tacos": 10.3,
+      "views": null,
+      "visits": null
+    }
+  ],
+  "trafficHistory": {
+    "strong": {
+      "views": 7418560,
+      "visits": 440169,
+      "carts": 42232,
+      "orders": 16450,
+      "kept": 14115,
+      "buyer_sum": 3899198,
+      "ads_spend": 585845.347054,
+      "ozz": 351236.83,
+      "ads_views": 3628673.0,
+      "ads_clicks": 161781.0,
+      "ads_carts": 19900.0,
+      "ads_own": 5990.0,
+      "ads_models": 1376.0,
+      "net_profit": 841475.0,
+      "from": "2026-03-01",
+      "to": "2026-08-31",
+      "days": 184
+    },
+    "slowing": {
+      "views": 1998825,
+      "visits": 123355,
+      "carts": 13629,
+      "orders": 5311,
+      "kept": 4512,
+      "buyer_sum": 1385156,
+      "ads_spend": 167589.070074,
+      "ozz": 147193.37,
+      "ads_views": 929690.0,
+      "ads_clicks": 47922.0,
+      "ads_carts": 6306.0,
+      "ads_own": 1975.0,
+      "ads_models": 434.0,
+      "net_profit": 195491.0,
+      "from": "2026-09-01",
+      "to": "2026-11-30",
+      "days": 91
+    },
+    "windows": [
+      {
+        "from": "2026-03-01",
+        "to": "2026-03-14",
+        "views": 436902,
+        "visits": 29543,
+        "carts": 2801,
+        "orders": 1291,
+        "kept": 1147,
+        "buyer_sum": 323485
+      },
+      {
+        "from": "2026-03-15",
+        "to": "2026-03-28",
+        "views": 708207,
+        "visits": 42894,
+        "carts": 3825,
+        "orders": 1479,
+        "kept": 1308,
+        "buyer_sum": 392122
+      },
+      {
+        "from": "2026-03-29",
+        "to": "2026-04-11",
+        "views": 757444,
+        "visits": 46687,
+        "carts": 4159,
+        "orders": 1499,
+        "kept": 1320,
+        "buyer_sum": 320460
+      },
+      {
+        "from": "2026-04-12",
+        "to": "2026-04-25",
+        "views": 790154,
+        "visits": 40561,
+        "carts": 3659,
+        "orders": 1200,
+        "kept": 1041,
+        "buyer_sum": 292734
+      },
+      {
+        "from": "2026-04-26",
+        "to": "2026-05-09",
+        "views": 634148,
+        "visits": 35851,
+        "carts": 3126,
+        "orders": 1316,
+        "kept": 1146,
+        "buyer_sum": 350557
+      },
+      {
+        "from": "2026-05-10",
+        "to": "2026-05-23",
+        "views": 475830,
+        "visits": 25054,
+        "carts": 2223,
+        "orders": 860,
+        "kept": 784,
+        "buyer_sum": 242708
+      },
+      {
+        "from": "2026-05-24",
+        "to": "2026-06-06",
+        "views": 511421,
+        "visits": 30334,
+        "carts": 3095,
+        "orders": 1146,
+        "kept": 986,
+        "buyer_sum": 257426
+      },
+      {
+        "from": "2026-06-07",
+        "to": "2026-06-20",
+        "views": 616190,
+        "visits": 35839,
+        "carts": 3411,
+        "orders": 1240,
+        "kept": 1081,
+        "buyer_sum": 285639
+      },
+      {
+        "from": "2026-06-21",
+        "to": "2026-07-04",
+        "views": 419617,
+        "visits": 25543,
+        "carts": 2441,
+        "orders": 952,
+        "kept": 817,
+        "buyer_sum": 213221
+      },
+      {
+        "from": "2026-07-05",
+        "to": "2026-07-18",
+        "views": 586089,
+        "visits": 34657,
+        "carts": 3618,
+        "orders": 1385,
+        "kept": 1218,
+        "buyer_sum": 283404
+      },
+      {
+        "from": "2026-07-19",
+        "to": "2026-08-01",
+        "views": 528767,
+        "visits": 33077,
+        "carts": 3547,
+        "orders": 1321,
+        "kept": 1117,
+        "buyer_sum": 279172
+      },
+      {
+        "from": "2026-08-02",
+        "to": "2026-08-15",
+        "views": 488366,
+        "visits": 30905,
+        "carts": 3214,
+        "orders": 1275,
+        "kept": 1103,
+        "buyer_sum": 309718
+      },
+      {
+        "from": "2026-08-16",
+        "to": "2026-08-29",
+        "views": 386170,
+        "visits": 24701,
+        "carts": 2644,
+        "orders": 1137,
+        "kept": 933,
+        "buyer_sum": 285276
+      }
+    ]
   }
 }
