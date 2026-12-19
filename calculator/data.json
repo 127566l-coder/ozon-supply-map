@@ -1,6 +1,6 @@
 {
   "format": "tamkar-calculator-v51",
-  "priceUpdated": "18.12.2026 12:55 МСК",
+  "priceUpdated": "19.12.2026 12:27 МСК",
   "orderFrom": "2026-12-11",
   "orderTo": "2026-12-17",
   "orderDays": 7,
@@ -9,7 +9,7 @@
   "rows": [
     {
       "a": 110,
-      "price": 875,
+      "price": 742,
       "cost": 89,
       "logs": [
         39,
@@ -42,7 +42,7 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая на ключи, 3 секции, с карабином",
-      "stockFbo": 364,
+      "stockFbo": 388,
       "recentOrders": [
         6,
         5
@@ -55,7 +55,7 @@
         "kind": "shelf"
       },
       "competitorBuyer": 297,
-      "strategyOrders": 26,
+      "strategyOrders": 35,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -116,10 +116,10 @@
         ],
         [
           "2026-12-18",
-          7,
-          875,
+          9,
+          860,
           425,
-          875
+          858
         ]
       ]
     },
@@ -152,7 +152,7 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая мини на ключи, 1 секция",
-      "stockFbo": 15,
+      "stockFbo": 14,
       "recentOrders": [
         4,
         92
@@ -166,7 +166,7 @@
         "previous": 4,
         "note": "Всплеск, причина и выкуп не подтверждены. Исключён из двухдневной базы; в 7-дневной базе оставлен как факт заказов."
       },
-      "strategyOrders": 97,
+      "strategyOrders": 99,
       "strategyExcluded": 92,
       "quotes": [
         [
@@ -224,6 +224,13 @@
           300,
           283,
           300
+        ],
+        [
+          "2026-12-18",
+          2,
+          300,
+          283,
+          300
         ]
       ]
     },
@@ -256,13 +263,13 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая мини на ключи, 1 секция, серая",
-      "stockFbo": 201,
+      "stockFbo": 197,
       "recentOrders": [
         9,
         9
       ],
       "excludedRecentIndices": [],
-      "strategyOrders": 24,
+      "strategyOrders": 28,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -323,9 +330,9 @@
         ],
         [
           "2026-12-18",
-          3,
+          4,
           300,
-          null,
+          210,
           300
         ]
       ]
@@ -359,13 +366,13 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая мини на ключи, 1 секция, серебристая",
-      "stockFbo": 113,
+      "stockFbo": 116,
       "recentOrders": [
         2,
         2
       ],
       "excludedRecentIndices": [],
-      "strategyOrders": 4,
+      "strategyOrders": 7,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -419,7 +426,7 @@
         ],
         [
           "2026-12-18",
-          1,
+          3,
           300,
           211,
           300
@@ -428,7 +435,7 @@
     },
     {
       "a": 118,
-      "price": 985,
+      "price": 822,
       "cost": 103,
       "logs": [
         40,
@@ -455,7 +462,7 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая на ключи, 4 секции, с карабином",
-      "stockFbo": 100,
+      "stockFbo": 102,
       "recentOrders": [
         0,
         2
@@ -503,7 +510,7 @@
     },
     {
       "a": 119,
-      "price": 875,
+      "price": 766,
       "cost": 89,
       "logs": [
         36,
@@ -536,13 +543,13 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая на ключи, 3 секции, красная",
-      "stockFbo": 76,
+      "stockFbo": 79,
       "recentOrders": [
         1,
         0
       ],
       "excludedRecentIndices": [],
-      "strategyOrders": 1,
+      "strategyOrders": 3,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -589,16 +596,16 @@
         ],
         [
           "2026-12-18",
-          1,
-          875,
-          null,
-          875
+          2,
+          821,
+          487,
+          821
         ]
       ]
     },
     {
       "a": 120,
-      "price": 875,
+      "price": 767,
       "cost": 89,
       "logs": [
         39,
@@ -631,7 +638,7 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая на ключи, 3 секции, чёрная",
-      "stockFbo": 83,
+      "stockFbo": 94,
       "recentOrders": [
         1,
         2
@@ -681,6 +688,13 @@
           875,
           588,
           875
+        ],
+        [
+          "2026-12-19",
+          1,
+          767,
+          411,
+          767
         ]
       ]
     },
@@ -719,7 +733,7 @@
         7
       ],
       "excludedRecentIndices": [],
-      "strategyOrders": 17,
+      "strategyOrders": 24,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -773,16 +787,23 @@
         ],
         [
           "2026-12-18",
-          5,
+          7,
           300,
-          287,
+          281,
+          300
+        ],
+        [
+          "2026-12-19",
+          2,
+          300,
+          280,
           300
         ]
       ]
     },
     {
       "a": 126,
-      "price": 900,
+      "price": 746,
       "cost": 91,
       "logs": [
         40,
@@ -809,13 +830,13 @@
       "marketingPrice": null,
       "group": "metal",
       "name": "Таблетница брелок металлическая на ключи, 4 секции",
-      "stockFbo": 97,
+      "stockFbo": 96,
       "recentOrders": [
         0,
         0
       ],
       "excludedRecentIndices": [],
-      "strategyOrders": 2,
+      "strategyOrders": 3,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -859,6 +880,13 @@
           900,
           509,
           900
+        ],
+        [
+          "2026-12-18",
+          1,
+          746,
+          509,
+          746
         ]
       ]
     },
@@ -891,7 +919,7 @@
       "marketingPrice": null,
       "group": "plastic",
       "name": "Таблетница на день 3 приёма, маленькая карманная",
-      "stockFbo": 426,
+      "stockFbo": 429,
       "recentOrders": [
         27,
         40
@@ -903,7 +931,7 @@
         "b": 126,
         "kind": "shelf"
       },
-      "strategyOrders": 90,
+      "strategyOrders": 102,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -964,9 +992,16 @@
         ],
         [
           "2026-12-18",
-          11,
+          12,
           175,
-          74,
+          79,
+          175
+        ],
+        [
+          "2026-12-19",
+          3,
+          175,
+          111,
           175
         ]
       ]
@@ -1000,7 +1035,7 @@
       "marketingPrice": null,
       "group": "plastic",
       "name": "Таблетница дорожная складная, 10 секций",
-      "stockFbo": 118,
+      "stockFbo": 110,
       "recentOrders": [
         74,
         71
@@ -1012,7 +1047,7 @@
         "b": 126,
         "kind": "shelf"
       },
-      "strategyOrders": 177,
+      "strategyOrders": 203,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -1073,9 +1108,9 @@
         ],
         [
           "2026-12-18",
-          20,
+          26,
           175,
-          77,
+          103,
           175
         ]
       ]
@@ -1109,7 +1144,7 @@
       "marketingPrice": null,
       "group": "plastic",
       "name": "Таблетница на день 3 приёма, маленькая, прозрачная",
-      "stockFbo": 402,
+      "stockFbo": 396,
       "recentOrders": [
         25,
         18
@@ -1121,7 +1156,7 @@
         "b": 128,
         "kind": "shelf"
       },
-      "strategyOrders": 55,
+      "strategyOrders": 65,
       "strategyExcluded": 0,
       "quotes": [
         [
@@ -1168,9 +1203,9 @@
         ],
         [
           "2026-12-18",
-          9,
+          10,
           175,
-          66,
+          90,
           175
         ]
       ]
@@ -1201,7 +1236,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1237,7 +1272,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1273,7 +1308,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 40,
       "recentOrders": [
         0,
         0
@@ -1309,7 +1344,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1345,7 +1380,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1381,7 +1416,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1417,7 +1452,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1453,7 +1488,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1489,7 +1524,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 20,
+      "stockFbo": 35,
       "recentOrders": [
         0,
         0
@@ -1525,7 +1560,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1561,7 +1596,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 26,
+      "stockFbo": 51,
       "recentOrders": [
         0,
         0
@@ -1597,7 +1632,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1633,7 +1668,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1669,7 +1704,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 29,
+      "stockFbo": 54,
       "recentOrders": [
         0,
         0
@@ -1705,7 +1740,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1741,7 +1776,7 @@
         null
       ],
       "marketingPrice": null,
-      "stockFbo": 25,
+      "stockFbo": 45,
       "recentOrders": [
         0,
         0
@@ -1752,11 +1787,11 @@
       "quotes": []
     }
   ],
-  "buyerUpdated": "Цены по заказам 10–18.12.2026 · 18.12 неполный день",
-  "revision": 10,
+  "buyerUpdated": "Цены по заказам 10–19.12.2026 · 19.12 неполный день",
+  "revision": 11,
   "recentFrom": "2026-12-16",
   "recentTo": "2026-12-17",
-  "stockUpdated": "18.12.2026 12:55 МСК",
+  "stockUpdated": "19.12.2026 12:27 МСК",
   "shelfUpdated": "2026-12-18",
   "funnelPeriods": {
     "march": {
@@ -1765,164 +1800,164 @@
       "rows": {
         "110": {
           "spend": 42260.35825,
-          "views": 294183.0,
-          "clicks": 13142.0,
-          "carts": 1462.0,
-          "own": 429.0,
-          "models": 147.0,
-          "ownRevenue": 300399.0
-        },
-        "130": {
-          "spend": 42481.650328,
-          "views": 101584.0,
-          "clicks": 6232.0,
-          "carts": 931.0,
-          "own": 358.0,
-          "models": 27.0,
-          "ownRevenue": 106891.0
+          "views": 294183,
+          "clicks": 13142,
+          "carts": 1462,
+          "own": 429,
+          "models": 147,
+          "ownRevenue": 300399
         },
         "115": {
           "spend": 18941.997484,
-          "views": 22885.0,
-          "clicks": 2267.0,
-          "carts": 209.0,
-          "own": 75.0,
-          "models": 32.0,
-          "ownRevenue": 32893.0
+          "views": 22885,
+          "clicks": 2267,
+          "carts": 209,
+          "own": 75,
+          "models": 32,
+          "ownRevenue": 32893
+        },
+        "130": {
+          "spend": 42481.650328,
+          "views": 101584,
+          "clicks": 6232,
+          "carts": 931,
+          "own": 358,
+          "models": 27,
+          "ownRevenue": 106891
         }
       },
       "shop": {
-        "ordered": 2995.0,
-        "buyerAmount": 768749.0,
-        "views": 1233459.0,
-        "visits": 78467.0,
-        "carts": 7174.0,
+        "ordered": 2995,
+        "buyerAmount": 768749,
+        "views": 1233459,
+        "visits": 78467,
+        "carts": 7174,
         "clickSpend": 103684.006062,
         "ozzSpend": 103218.14,
-        "adViews": 418652.0,
-        "clicks": 21641.0,
-        "adCarts": 2602.0,
-        "own": 885.0,
-        "models": 217.0
+        "adViews": 418652,
+        "clicks": 21641,
+        "adCarts": 2602,
+        "own": 885,
+        "models": 217
       }
     },
     "april": {
       "label": "Апрель 2026 · Statistics",
       "days": 30,
       "rows": {
-        "117": {
-          "spend": 8277.967082,
-          "views": 79639.0,
-          "clicks": 3211.0,
-          "carts": 313.0,
-          "own": 53.0,
-          "models": 37.0,
-          "ownRevenue": 18300.0
-        },
         "110": {
           "spend": 38784.870853,
-          "views": 215815.0,
-          "clicks": 10437.0,
-          "carts": 1087.0,
-          "own": 286.0,
-          "models": 107.0,
-          "ownRevenue": 188213.0
-        },
-        "130": {
-          "spend": 32954.101546000005,
-          "views": 344122.0,
-          "clicks": 13879.0,
-          "carts": 1752.0,
-          "own": 502.0,
-          "models": 58.0,
-          "ownRevenue": 129591.0
-        },
-        "140": {
-          "spend": 27936.578441999998,
-          "views": 259289.0,
-          "clicks": 9670.0,
-          "carts": 1148.0,
-          "own": 374.0,
-          "models": 12.0,
-          "ownRevenue": 97454.0
-        },
-        "116": {
-          "spend": 1213.044053,
-          "views": 22996.0,
-          "clicks": 802.0,
-          "carts": 59.0,
-          "own": 10.0,
-          "models": 12.0,
-          "ownRevenue": 5500.0
-        },
-        "119": {
-          "spend": 2171.997636,
-          "views": 2745.0,
-          "clicks": 115.0,
-          "carts": 8.0,
-          "own": 0.0,
-          "models": 0.0,
-          "ownRevenue": 0.0
-        },
-        "120": {
-          "spend": 2215.094436,
-          "views": 5188.0,
-          "clicks": 175.0,
-          "carts": 4.0,
-          "own": 1.0,
-          "models": 2.0,
-          "ownRevenue": 685.0
-        },
-        "118": {
-          "spend": 1303.090049,
-          "views": 3830.0,
-          "clicks": 160.0,
-          "carts": 8.0,
-          "own": 1.0,
-          "models": 0.0,
-          "ownRevenue": 799.0
-        },
-        "125": {
-          "spend": 552.784413,
-          "views": 632.0,
-          "clicks": 26.0,
-          "carts": 3.0,
-          "own": 0.0,
-          "models": 0.0,
-          "ownRevenue": 0.0
+          "views": 215815,
+          "clicks": 10437,
+          "carts": 1087,
+          "own": 286,
+          "models": 107,
+          "ownRevenue": 188213
         },
         "115": {
           "spend": 1297.705144,
-          "views": 7909.0,
-          "clicks": 249.0,
-          "carts": 24.0,
-          "own": 5.0,
-          "models": 2.0,
-          "ownRevenue": 1495.0
+          "views": 7909,
+          "clicks": 249,
+          "carts": 24,
+          "own": 5,
+          "models": 2,
+          "ownRevenue": 1495
+        },
+        "116": {
+          "spend": 1213.044053,
+          "views": 22996,
+          "clicks": 802,
+          "carts": 59,
+          "own": 10,
+          "models": 12,
+          "ownRevenue": 5500
+        },
+        "117": {
+          "spend": 8277.967082,
+          "views": 79639,
+          "clicks": 3211,
+          "carts": 313,
+          "own": 53,
+          "models": 37,
+          "ownRevenue": 18300
+        },
+        "118": {
+          "spend": 1303.090049,
+          "views": 3830,
+          "clicks": 160,
+          "carts": 8,
+          "own": 1,
+          "models": 0,
+          "ownRevenue": 799
+        },
+        "119": {
+          "spend": 2171.997636,
+          "views": 2745,
+          "clicks": 115,
+          "carts": 8,
+          "own": 0,
+          "models": 0,
+          "ownRevenue": 0
+        },
+        "120": {
+          "spend": 2215.094436,
+          "views": 5188,
+          "clicks": 175,
+          "carts": 4,
+          "own": 1,
+          "models": 2,
+          "ownRevenue": 685
+        },
+        "125": {
+          "spend": 552.784413,
+          "views": 632,
+          "clicks": 26,
+          "carts": 3,
+          "own": 0,
+          "models": 0,
+          "ownRevenue": 0
         },
         "126": {
           "spend": 3910.457669,
-          "views": 11961.0,
-          "clicks": 502.0,
-          "carts": 43.0,
-          "own": 8.0,
-          "models": 2.0,
-          "ownRevenue": 5270.0
+          "views": 11961,
+          "clicks": 502,
+          "carts": 43,
+          "own": 8,
+          "models": 2,
+          "ownRevenue": 5270
+        },
+        "130": {
+          "spend": 32954.101546000005,
+          "views": 344122,
+          "clicks": 13879,
+          "carts": 1752,
+          "own": 502,
+          "models": 58,
+          "ownRevenue": 129591
+        },
+        "140": {
+          "spend": 27936.578441999998,
+          "views": 259289,
+          "clicks": 9670,
+          "carts": 1148,
+          "own": 374,
+          "models": 12,
+          "ownRevenue": 97454
         }
       },
       "shop": {
-        "ordered": 3046.0,
-        "buyerAmount": 696925.0,
-        "views": 1686330.0,
-        "visits": 95167.0,
-        "carts": 8521.0,
+        "ordered": 3046,
+        "buyerAmount": 696925,
+        "views": 1686330,
+        "visits": 95167,
+        "carts": 8521,
         "clickSpend": 120617.691323,
         "ozzSpend": 44948.560000000005,
-        "adViews": 954126.0,
-        "clicks": 39226.0,
-        "adCarts": 4449.0,
-        "own": 1244.0,
-        "models": 233.0
+        "adViews": 954126,
+        "clicks": 39226,
+        "adCarts": 4449,
+        "own": 1244,
+        "models": 233
       }
     },
     "dec": {
@@ -1930,100 +1965,100 @@
       "days": 12,
       "rows": {
         "110": {
-          "spend": 18176.0,
-          "views": 43188.0,
-          "clicks": 3785.0,
-          "carts": 502.0,
-          "own": 135.0,
-          "models": 55.0,
-          "ownRevenue": 67330.0
+          "spend": 18176,
+          "views": 43188,
+          "clicks": 3785,
+          "carts": 502,
+          "own": 135,
+          "models": 55,
+          "ownRevenue": 67330
         },
         "116": {
           "spend": 327.08,
-          "views": 1813.0,
-          "clicks": 144.0,
-          "carts": 16.0,
-          "own": 4.0,
-          "models": 2.0,
-          "ownRevenue": 1200.0
+          "views": 1813,
+          "clicks": 144,
+          "carts": 16,
+          "own": 4,
+          "models": 2,
+          "ownRevenue": 1200
         },
         "119": {
           "spend": 132.95,
-          "views": 558.0,
-          "clicks": 19.0,
-          "carts": 2.0,
-          "own": 0.0,
-          "models": 0.0,
-          "ownRevenue": 0.0
+          "views": 558,
+          "clicks": 19,
+          "carts": 2,
+          "own": 0,
+          "models": 0,
+          "ownRevenue": 0
         },
         "120": {
           "spend": 513.21,
-          "views": 1007.0,
-          "clicks": 70.0,
-          "carts": 6.0,
-          "own": 1.0,
-          "models": 0.0,
-          "ownRevenue": 700.0
+          "views": 1007,
+          "clicks": 70,
+          "carts": 6,
+          "own": 1,
+          "models": 0,
+          "ownRevenue": 700
         },
         "126": {
           "spend": 1303.1,
-          "views": 4061.0,
-          "clicks": 185.0,
-          "carts": 19.0,
-          "own": 3.0,
-          "models": 2.0,
-          "ownRevenue": 2334.0
+          "views": 4061,
+          "clicks": 185,
+          "carts": 19,
+          "own": 3,
+          "models": 2,
+          "ownRevenue": 2334
         },
         "130": {
           "spend": 6690.72,
-          "views": 26934.0,
-          "clicks": 1241.0,
-          "carts": 188.0,
-          "own": 33.0,
-          "models": 1.0,
-          "ownRevenue": 5918.0
+          "views": 26934,
+          "clicks": 1241,
+          "carts": 188,
+          "own": 33,
+          "models": 1,
+          "ownRevenue": 5918
         },
         "140": {
           "spend": 51.71,
-          "views": 739.0,
-          "clicks": 29.0,
-          "carts": 6.0,
-          "own": 24.0,
-          "models": 2.0,
-          "ownRevenue": 4622.0
+          "views": 739,
+          "clicks": 29,
+          "carts": 6,
+          "own": 24,
+          "models": 2,
+          "ownRevenue": 4622
         },
         "145": {
           "spend": 3349.49,
-          "views": 16775.0,
-          "clicks": 649.0,
-          "carts": 88.0,
-          "own": 24.0,
-          "models": 2.0,
-          "ownRevenue": 4439.0
+          "views": 16775,
+          "clicks": 649,
+          "carts": 88,
+          "own": 24,
+          "models": 2,
+          "ownRevenue": 4439
         }
       }
     }
   },
   "strategyPeriod": {
     "from": "2026-12-15",
-    "to": "2026-12-17",
-    "days": 3,
-    "note": "15.12 переходный день, 16–17.12 CPC расход 0; 92 ед. 115 от 17.12 исключены только из расчётного состава продаж."
+    "to": "2026-12-18",
+    "days": 4,
+    "note": "15.12 переходный день; 92 ед. 115 от 17.12 исключены только из расчётного состава продаж."
   },
   "recentComparisons": [
     {
       "from": "2026-12-15",
-      "to": "2026-12-17",
-      "orders": 498,
-      "sellerOrders": 124035,
-      "margin": 34324,
+      "to": "2026-12-18",
+      "orders": 574,
+      "sellerOrders": 147364,
+      "margin": 39886,
       "factDays": 0,
-      "planDays": 3,
-      "adSpend": 1675,
+      "planDays": 4,
+      "adSpend": 2534,
       "clickSpend": 728,
-      "ozzSpend": 947,
-      "coinvest": 46.3,
-      "tacos": 1.4,
+      "ozzSpend": 1806,
+      "coinvest": 45.4,
+      "tacos": 1.7,
       "views": null,
       "visits": null
     },
@@ -2100,12 +2135,12 @@
       "buyer_sum": 3899198,
       "ads_spend": 585845.347054,
       "ozz": 351236.83,
-      "ads_views": 3628673.0,
-      "ads_clicks": 161781.0,
-      "ads_carts": 19900.0,
-      "ads_own": 5990.0,
-      "ads_models": 1376.0,
-      "net_profit": 841475.0,
+      "ads_views": 3628673,
+      "ads_clicks": 161781,
+      "ads_carts": 19900,
+      "ads_own": 5990,
+      "ads_models": 1376,
+      "net_profit": 841475,
       "from": "2026-03-01",
       "to": "2026-08-31",
       "days": 184
@@ -2119,12 +2154,12 @@
       "buyer_sum": 1385156,
       "ads_spend": 167589.070074,
       "ozz": 147193.37,
-      "ads_views": 929690.0,
-      "ads_clicks": 47922.0,
-      "ads_carts": 6306.0,
-      "ads_own": 1975.0,
-      "ads_models": 434.0,
-      "net_profit": 195491.0,
+      "ads_views": 929690,
+      "ads_clicks": 47922,
+      "ads_carts": 6306,
+      "ads_own": 1975,
+      "ads_models": 434,
+      "net_profit": 195491,
       "from": "2026-09-01",
       "to": "2026-11-30",
       "days": 91
@@ -2263,5 +2298,5 @@
     ]
   },
   "quotesFrom": "2026-12-10",
-  "quotesTo": "2026-12-18"
+  "quotesTo": "2026-12-19"
 }
